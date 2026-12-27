@@ -1,0 +1,30 @@
+cff-version: "1.2.0"
+message: >-
+  Please cite the Paper XX R07 preprint when using this supplement.
+  CC BY-NC-ND 4.0 applies only to Paper_XX_R07.pdf.
+  The PolyForm Noncommercial License 1.0.0 applies only to the authors'
+  original software in Paper_XX_R07_Supplement.zip.
+  Third-party materials retain their respective terms.
+type: software
+title: "Conductor windows and saturation at two for rational points on elliptic curves (computational supplement)"
+version: "R07"
+repository-code: "https://github.com/eit-orbitos/bsd-conductor-windows"
+authors:
+  - family-names: Mladenovski
+    given-names: Toni
+    orcid: "https://orcid.org/0009-0009-8343-662X"
+  - family-names: Mladenski
+    given-names: Mihail
+doi: "10.5281/zenodo.25672177"
+preferred-citation:
+  type: article
+  title: "Conductor windows and saturation at two for rational points on elliptic curves"
+  authors:
+    - family-names: Mladenovski
+      given-names: Toni
+      orcid: "https://orcid.org/0009-0009-8343-662X"
+    - family-names: Mladenski
+      given-names: Mihail
+  year: 2026
+  notes: "Preprint, Paper XX, R07."
+  doi: "10.5281/zenodo.25672177"
