@@ -1,0 +1,32 @@
+Lean (version 4.20.0, x86_64-unknown-linux-gnu, commit 77cfc4d1a4f6, Release)
+Source Paper_XX_R07_Supplement.zip SHA-256 69c360a48db97ea866d558f5033ce7dedd5219ab55276d25a22e07512cbee18e and 36 file checks match
+145 models, 2951 supports, 2822 distinct, 81 inclusion-minimal
+Python only: all 1048576 subsets tested, minimum 13, exactly 28 winners
+Poster.lean SHA-256 81e6c634686fca99fba3cdb85e47fc4c5acf03a5c8054f119f5938403b331ca0
+R07 source bound, 2,951 supports reduced to 81. Python scalar and packed tables agree, 0 below 13 and 28 at 13.
+Bounds.lean SHA-256 e9dfed53523bc10851406a67a97a871b122bb21a8603460709b6290af87e7cc6
+81e6c634686fca99fba3cdb85e47fc4c5acf03a5c8054f119f5938403b331ca0  Poster.lean
+e9dfed53523bc10851406a67a97a871b122bb21a8603460709b6290af87e7cc6  Bounds.lean
+b804bd181cec635466533dfb679bf8f8c4fe85c7e7f07151811c7568aa8d9619  generate.py
+fb7ffb5b3428b59bd85d96aa45c7418fabb75bfd6673f90de4be971b56b05efc  build_bounds.py
+b1a88ff98b9eb4f96aaf762f9d1ef0e692c9e52a80c51bbb58f3686a6f01571f  lean-toolchain
+e12eaf83ea73a680a1d5059a43d2c2c5c8f6f9bd06efca6846730ca9d8f93bfe  check.sh
+'PaperXX.pool_size' does not depend on any axioms
+'PaperXX.pool_order' does not depend on any axioms
+'PaperXX.ring_count' does not depend on any axioms
+'PaperXX.valid_rows' does not depend on any axioms
+'PaperXX.distinct_rings' does not depend on any axioms
+'PaperXX.total_lights' does not depend on any axioms
+'PaperXX.frequencies' does not depend on any axioms
+'PaperXX.frequency_41' does not depend on any axioms
+'PaperXX.frequency_61' does not depend on any axioms
+'PaperXX.gold_strands' does not depend on any axioms
+'PaperXX.support_count' does not depend on any axioms
+'PaperXX.singleton_supports' does not depend on any axioms
+'PaperXX.all_rings_cover' does not depend on any axioms
+'PaperXXBounds.noSmaller' depends on axioms: [propext]
+'PaperXXBounds.exactThirteen' depends on axioms: [propext]
+'PaperXXBounds.rowCount' does not depend on any axioms
+'PaperXXBounds.rowsDistinct' does not depend on any axioms
+'PaperXXBounds.rowsInRange' does not depend on any axioms
+PASS 18 finite statements checked in Lean 4.20.0

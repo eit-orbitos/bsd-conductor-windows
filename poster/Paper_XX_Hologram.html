@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="citation_title" content="Conductor windows and saturation at two for rational points on elliptic curves">
+<meta name="citation_author" content="Toni Mladenovski"><meta name="citation_author" content="Mihail Mladenski"><meta name="citation_doi" content="10.5281/zenodo.25672177">
+<title>13 primes for 145 models · Paper XX R07</title>
+<style>
+:root{color-scheme:dark;--bg:#040a18;--border:#24374d;--cyan:#63ebfd;--gold:#ffca72;--grey:#b2c5de;--white:#f1f6ff;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white)}main{max-width:1460px;margin:auto;padding:0 clamp(18px,4vw,66px)}
+header,.intro,.control,.hrow,footer,.inline,.byline,.titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:22px 0;border-bottom:1px solid var(--border);font:14px var(--mono);letter-spacing:1.4px}
+.word{color:var(--cyan);font-weight:bold}.brand{font:700 20px Arial,sans-serif;letter-spacing:1.4px}.brand svg{width:38px;height:38px;flex-shrink:0}.stamp{color:var(--grey)}
+.intro{align-items:flex-end;margin:29px 0 10px}
+h1{font-size:clamp(37px,5.8vw,86px);line-height:1.04;letter-spacing:-.055em;margin:0 0 13px}h1 span{color:var(--cyan)}
+p{margin:0;color:var(--grey)}.dek{text-wrap:balance;font-size:clamp(16px,1.43vw,22px);line-height:1.42;max-width:950px}
+button,a,summary,input{touch-action:manipulation}button{font:inherit;background:none;color:inherit;cursor:pointer;border:1px solid var(--border);border-radius:7px;padding:8px 12px;line-height:1.35}button:hover{border-color:var(--cyan);background:#0c2136}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}a{color:var(--cyan);text-underline-offset:4px;text-decoration-thickness:1px}
+.layout{display:grid;grid-template-columns:minmax(0,1.78fr) minmax(345px,1fr);gap:clamp(26px,4vw,68px);align-items:center;padding:15px 0 26px}
+.viz{min-width:0}figure{margin:0;position:relative}canvas{display:block;width:100%;aspect-ratio:1200/952;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+#tip{position:absolute;font:13px var(--mono);color:var(--white);white-space:nowrap;background:#091b2fee;border:1px solid #406584;border-radius:6px;padding:8px 12px;pointer-events:none;box-shadow:0 3px 16px #040915}
+.control{min-height:54px;flex-wrap:wrap;font-size:14px;gap:8px;color:var(--grey)}.control button{font-weight:600;color:var(--white);font-size:14px}.control .inline{gap:7px}.control #play{color:var(--cyan);min-width:86px}
+.side{padding-top:6px;min-width:0}
+h2{font-size:clamp(23px,2.2vw,32px);line-height:1.14;margin:0 0 12px;letter-spacing:-.035em}
+.side p{font-size:16px}.gold{color:var(--gold)}.eyebrow{font:13px var(--mono);color:var(--cyan);letter-spacing:1.1px;text-transform:uppercase}
+.hrow{margin-top:22px;gap:7px}.hrow button{font-size:14px;padding:6px 10px}
+#ring{display:block;width:100%;accent-color:var(--cyan);margin:13px 0 21px;cursor:pointer}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:4px;border-top:1px solid var(--border);padding:17px 0 12px}
+.chart{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.tile{padding:9px 8px 10px;position:relative;overflow:hidden;background:#091426;border:1px solid #203348;border-radius:5px;text-align:left;color:var(--cyan)}
+.tile .pair{display:flex;align-items:baseline;justify-content:space-between;gap:3px}.tile strong{font:700 19px var(--mono)}.tile small{font:12px var(--mono);color:var(--grey)}
+.tile .meter{display:block;height:3px;background:#243954;margin-top:6px}.tile i{display:block;height:3px;background:currentColor}
+.tile.must{color:var(--gold)}.tile[aria-pressed="true"]{border-color:currentColor;box-shadow:0 0 0 1px currentColor inset;background:#112738}.tile.out{opacity:.33}.tile.out:hover{opacity:1}.tile.in{border-color:currentColor}
+.note{font-size:13px!important;margin-top:11px}.result{min-height:83px;padding:14px 0 0;font-size:15.5px;line-height:1.43;color:var(--white)}.result strong{color:var(--gold)}.seq{display:block;color:var(--cyan);font:16px/1.65 var(--mono);letter-spacing:.01em;margin-top:4px}
+footer{border-top:1px solid var(--border);padding:22px 0 15px;align-items:center}.refs{max-width:950px}.refs h3{margin:0 0 7px;font-size:18px;line-height:1.35}.byline{font-size:15px;display:block}.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:11px;font:14px var(--mono)}.qr svg{display:block;width:110px;height:110px}
+details{border-top:1px solid var(--border);margin-top:10px;padding:16px 0 32px}summary{color:var(--cyan);cursor:pointer;font-size:15px}details p{margin-top:12px;max-width:920px}code{font:14px/1.6 var(--mono);overflow-wrap:anywhere;display:block;color:#dbeaff}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1.3fr) minmax(303px,1fr);gap:20px}.tile{padding:8px 5px}.control{justify-content:center}.tile strong{font-size:16px}.tile small{font-size:11px}.chart{gap:4px}.side p{font-size:15px}header{font-size:12px}.brand{font-size:17px}}
+@media(max-width:770px){.layout{display:block;padding:6px 0}.side{padding:20px 0 10px}.intro{margin-top:21px}header{padding:13px 0;font-size:11px}.brand{font-size:16px;gap:7px}.brand svg{width:29px;height:29px}.stamp .when{display:none}.control{gap:8px;font-size:13px}.control button{padding:7px 10px;font-size:13px}.chart{gap:6px}.tile{padding:9px 6px}.tile strong{font-size:18px}.result{min-height:74px}.refs h3{font-size:16px}.byline{font-size:14px}.links{font-size:13px}.qr svg{width:89px;height:89px}.hrow{margin-top:15px}.intro h1{font-size:clamp(31px,8vw,56px)}}
+@media(max-width:500px){.role{display:none}.intro h1{font-size:8.1vw}.control{justify-content:space-between}.control>span{max-width:140px;text-align:right}footer{display:block}.qr svg{margin-top:18px;width:105px;height:105px}.links{gap:10px}.refs{min-width:0}.result{font-size:15px}.seq{font-size:14px}.tile strong{font-size:16px}.note{font-size:12.5px!important}.eyebrow{font-size:12px}.stamp{letter-spacing:.9px}}
+</style></head>
+<body><main>
+<header><div class="brand inline"><svg viewBox="-21 -21 42 42" fill="none" stroke-width="1.5" aria-hidden="true"><ellipse rx="19" ry="7" stroke="#60e9fa" transform="rotate(23)"/><ellipse rx="19" ry="7" stroke="#f1f6ff" transform="rotate(83)"/><ellipse rx="19" ry="7" stroke="#909fff" transform="rotate(143)"/><circle r="2.5" fill="#ffc670"/></svg>NOVA Q<span class="stamp role">&nbsp; / &nbsp;EIT NETWORKS LLC</span></div><div class="stamp"><span class="word">PAPER XX</span> &nbsp;/&nbsp; R07<span class="when">&nbsp; / &nbsp;26 DEC 2026</span></div></header>
+<div class="intro"><div><h1><span>13</span> primes for 145 models</h1><p class="dek">Among the 20 primes from 5 to 79, exactly 28 sets of 13 certify all 145 selected elliptic curve models. No smaller set in this pool suffices.</p></div></div>
+<div class="layout">
+<div class="viz">
+<figure><canvas id="view" width="1200" height="952" tabindex="0" aria-label="28 rings of selected primes. Drag or use arrow keys to turn the hologram. Press space to pause or resume. Explore each ring using the slider." aria-describedby="read">Each ring contains 13 selected primes. Use the controls below to inspect the data.</canvas><span id="tip" hidden></span></figure>
+<div class="control"><div class="inline"><button id="play" type="button">Pause</button><button id="reset" type="button">Reset view</button></div><span>Drag to rotate · Tap a light</span></div>
+</div>
+<section class="side" aria-label="Inspect the prime sets">
+<h2>Inside the 28 rings</h2>
+<p id="read">Each ring shows one minimum set of 13 primes. The <span class="gold">four gold strands</span> follow the primes required in every set.</p>
+<div class="hrow"><label class="eyebrow" for="ring" id="label">All 28 sets</label><div class="inline"><button id="prev" aria-label="Previous set">−</button><button id="next" aria-label="Next set">+</button><button id="all">Show all</button></div></div>
+<input type="range" min="0" max="28" value="0" step="1" id="ring" aria-label="Minimum set, zero for all">
+<div class="heading"><div class="eyebrow">Prime</div><div class="eyebrow">Sets out of 28</div></div>
+<div class="chart" id="chart"></div>
+<p class="note">Select a prime to follow its strand. Select it again to return.</p>
+<div id="readout" role="status" class="result" aria-live="polite"></div>
+</section></div>
+<footer><div class="refs"><h3>Conductor windows and saturation at two for rational points on elliptic curves</h3><p class="byline">Toni Mladenovski &amp; Mihail Mladenski · EIT Networks LLC, USA</p><div class="links"><a href="https://doi.org/10.5281/zenodo.25672177" target="_blank" rel="noopener">DOI 10.5281/zenodo.25672177</a><a href="https://github.com/eit-orbitos/bsd-conductor-windows" target="_blank" rel="noopener">GitHub repository</a></div></div>
+<a class="qr" id="qr" href="https://doi.org/10.5281/zenodo.25672177" aria-label="Open the original preprint by DOI" target="_blank" rel="noopener"></a></footer>
+<details><summary>Data, interpretation and SHA-256</summary>
+<p>For each of the 145 selected models, the test certifies independence and 2-saturation modulo torsion for the supplied tuple of rational points. The 28 minimum sets give the same result on this register. This finite computation does not settle the Birch and Swinnerton-Dyer conjecture.</p>
+<p>Rings are numbered from the top in the order of <a href="https://zenodo.org/records/25672177/files/Paper_XX_R07_Supplement.zip?download=1">the R07 supplement</a>, in <b>results/panels.json</b>. The shape, spacing, twist and blue-to-violet gradient help distinguish layers. The height of a ring represents its position in the list. A light marks a selected prime and a hollow point marks an omitted prime. The four gold primes occur in every minimum set.</p>
+<p>Source preprint PDF · SHA-256</p><code id="phash"></code>
+<p>Computational supplement ZIP · SHA-256</p><code id="zhash"></code>
+</details>
+</main>
+<script>
+const data={"doi":"10.5281/zenodo.25672177","url":"https://doi.org/10.5281/zenodo.25672177","repo":"https://github.com/eit-orbitos/bsd-conductor-windows","primes":[5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79],"sets":[[5,7,11,17,23,37,47,53,59,61,71,73,79],[5,7,13,17,19,31,37,43,47,59,61,73,79],[5,7,13,17,19,31,37,47,59,61,71,73,79],[5,7,17,19,23,37,47,53,59,61,71,73,79],[5,7,17,19,29,37,47,53,59,61,71,73,79],[5,7,17,19,31,37,47,53,59,61,71,73,79],[5,7,17,19,37,47,53,59,61,67,71,73,79],[5,7,17,23,29,37,47,53,59,61,71,73,79],[5,7,17,23,31,37,47,53,59,61,71,73,79],[5,7,17,23,37,47,53,59,61,67,71,73,79],[5,11,13,17,19,29,31,37,43,47,61,67,79],[5,11,13,17,19,37,43,47,53,61,67,73,79],[5,11,17,19,37,43,47,53,61,67,71,73,79],[5,13,17,19,29,31,37,43,47,59,61,67,79],[5,13,17,19,37,43,47,53,59,61,67,73,79],[7,11,17,23,29,37,47,53,59,61,67,71,79],[7,11,17,23,37,43,47,53,61,67,71,73,79],[7,13,17,19,29,31,37,43,47,59,61,67,79],[7,13,17,19,29,31,37,47,59,61,67,71,79],[7,13,17,19,31,37,43,47,59,61,67,73,79],[7,13,17,19,31,37,47,59,61,67,71,73,79],[7,13,17,23,29,31,37,47,59,61,67,71,79],[7,17,19,29,31,37,41,47,59,67,71,73,79],[7,17,19,29,37,47,53,59,61,67,71,73,79],[7,17,19,31,37,47,53,59,61,67,71,73,79],[7,17,23,29,37,47,53,59,61,67,71,73,79],[7,17,23,31,37,47,53,59,61,67,71,73,79],[7,17,23,37,43,47,53,59,61,67,71,73,79]],"freq":[15,23,6,11,28,18,11,11,14,28,1,10,28,18,24,27,20,21,22,28],"always":[17,37,47,79],"pdfSHA":"bd0f679f9e7c48362662d4b42765533ae7334123ce14f02e35cd0e31b925e094","zipSHA":"69c360a48db97ea866d558f5033ce7dedd5219ab55276d25a22e07512cbee18e","qr":[[1,1,1,1,1,1,1,0,1,0,1,0,0,1,1,1,1,0,0,1,0,1,1,1,0,0,1,1,1,1,1,1,1],[1,0,0,0,0,0,1,0,0,0,1,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,1],[1,0,1,1,1,0,1,0,0,0,0,1,1,0,0,1,0,0,0,1,0,1,1,1,0,0,1,0,1,1,1,0,1],[1,0,1,1,1,0,1,0,0,1,1,0,1,1,0,0,1,0,1,0,0,0,0,1,0,0,1,0,1,1,1,0,1],[1,0,1,1,1,0,1,0,1,1,0,1,0,1,0,1,1,1,0,0,1,1,1,1,1,0,1,0,1,1,1,0,1],[1,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,0,0,0,1],[1,1,1,1,1,1,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,1,1,1,1,1,1],[0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,1,1,0,1,1,1,1,0,1,1,0,0,0,0,0,0,0,0],[0,1,1,1,1,1,1,1,0,1,0,1,1,1,0,0,1,1,1,1,1,0,1,0,1,0,0,1,1,0,0,0,1],[0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,1,0,1,0,1,0,1,0,1,0,0,1,1,0,1,1,0,1],[0,0,0,1,0,1,1,0,0,1,0,0,1,0,0,1,1,1,0,0,1,0,1,0,1,1,1,0,1,0,1,1,0],[1,1,0,0,0,1,0,1,0,0,0,1,0,1,1,0,0,1,1,0,1,1,1,1,0,0,1,0,1,1,1,0,1],[0,1,0,1,0,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1,1,0,0,1],[1,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1,1,1,1,1,1,1,0,1,1,1,1],[0,0,1,1,1,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,1,0,1,0,0,1,1,0,1,1,1,1,0],[1,1,0,1,1,1,0,1,1,1,0,0,1,0,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1,1,1,0,0],[0,1,0,0,1,0,1,0,0,1,1,1,1,0,0,1,0,0,1,0,1,0,0,0,1,1,0,1,1,0,0,0,1],[0,1,0,0,0,1,0,1,1,0,1,1,0,0,1,0,1,0,1,1,0,1,0,1,1,0,1,1,0,1,1,1,1],[1,1,1,1,1,1,1,0,0,1,1,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0],[1,0,1,1,0,0,0,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,0,1,1,1,1,1,1,1],[1,1,0,0,1,1,1,1,0,1,1,1,1,0,0,0,1,0,0,1,0,1,0,1,0,0,0,1,1,1,0,1,1],[1,0,1,0,0,1,0,1,0,0,1,0,1,1,0,0,0,0,1,0,1,0,0,1,1,1,1,0,0,1,0,0,1],[1,0,0,1,1,1,1,1,0,1,1,1,1,1,1,0,0,0,0,1,0,0,1,0,1,1,0,1,0,0,0,1,0],[1,0,0,1,1,1,0,1,0,0,0,1,0,1,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,1,1,1],[1,0,0,1,1,1,1,0,1,1,0,1,0,0,0,1,0,1,0,1,0,0,0,0,1,1,1,1,1,0,0,1,0],[0,0,0,0,0,0,0,0,1,1,1,1,0,0,1,0,1,1,0,1,0,0,1,0,1,0,0,0,1,0,1,0,1],[1,1,1,1,1,1,1,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,1,1,1,0,1,0,1,0,1,0,0],[1,0,0,0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,1,1,0],[1,0,1,1,1,0,1,0,1,1,0,0,1,1,1,1,0,0,1,0,1,1,1,0,1,1,1,1,1,1,0,0,0],[1,0,1,1,1,0,1,0,1,1,1,1,0,1,1,0,1,0,0,0,0,1,0,1,0,1,0,0,1,1,0,0,1],[1,0,1,1,1,0,1,0,1,1,0,0,0,0,0,0,1,0,1,0,1,1,0,1,0,0,1,1,0,1,0,0,0],[1,0,0,0,0,0,1,0,1,1,1,1,0,0,0,1,1,1,1,0,0,1,1,1,0,1,0,0,1,1,1,0,0],[1,1,1,1,1,1,1,0,0,1,0,0,1,1,0,0,1,0,1,0,1,0,0,0,1,1,0,1,0,0,0,1,0]]};
+// Orthographic 3-D projection. One ring per archived minimum set.
+function drawSculpture(ctx, data, opt={}) {
+ const {sin,cos,PI,pow,abs,sqrt,max,min,round,floor}=Math, tau=2*PI;
+ const {angle=0,tilt=.368,roll=.205,active=-1,prime=0,quality=1,time=0}=opt;
+ const mix=(a,b,t)=>a.map((u,i)=>round(u+(b[i]-u)*t));
+ const cyan=[54,235,255],indigo=[119,121,255],gold=[255,181,73],cream=[255,247,197],ice=[195,254,255],bg=[4,10,24];
+ const rgb=(c,a=1)=>'rgba('+c.join(',')+','+min(1,max(0,a))+')';
+ const color=t=>t<.52?mix(cyan,[52,175,255],t/.52):mix([52,175,255],[173,118,255],(t-.52)/.48);
+ function path(ps,c,opacity,w,closed=false) {
+  ctx.beginPath(); ctx.moveTo(ps[0][0],ps[0][1]); for (let k=1;k<ps.length;k++) ctx.lineTo(ps[k][0],ps[k][1]);
+  if(closed)ctx.closePath();ctx.strokeStyle=rgb(c,opacity);ctx.lineWidth=w;ctx.stroke();
+ }
+ function dot(p,r,c,a=1) {ctx.fillStyle=rgb(c,a);ctx.beginPath();ctx.arc(p[0],p[1],r,0,tau);ctx.fill()}
+ function halo(p,rx,ry,c,a) {
+  ctx.save();ctx.translate(p[0],p[1]);ctx.scale(rx,ry);
+  const g=ctx.createRadialGradient(0,0,0,0,0,1);
+  g.addColorStop(0,rgb(c,a));g.addColorStop(.26,rgb(c,a*.58));g.addColorStop(.58,rgb(c,a*.16));g.addColorStop(1,rgb(c,0));
+  ctx.fillStyle=g;ctx.fillRect(-1,-1,2,2);ctx.restore();
+ }
+ const {primes,sets,always}=data;
+ const R=(t)=>sqrt(166*166+4*(t-.5)*(t-.5)*330*330);
+ const st=sin(tilt),ct=cos(tilt),sr=sin(roll),cr=cos(roll);
+ const P=(a,t,rad=R(t))=>{
+   const xx=rad*cos(a),zz=rad*sin(a),yy=(t-.5)*552;
+   const h=ct*yy+st*zz,z=ct*zz-st*yy;
+   return [600+cr*xx-sr*h,476+sr*xx+cr*h,z,sin(a)];
+ };
+ const A=(i,t)=>tau*(i/20+.066)+angle-2.54*(t-.5);
+ const ring=(t,a,b,rad=R(t),n=120)=>Array.from({length:n+1},(_,j)=>P(a+(b-a)*j/n,t,rad));
+ const helix=(i,u=0,v=1,offset=0,rad=0,n=90)=>Array.from({length:n+1},(_,j)=>{let t=u+(v-u)*j/n;return P(A(i,t)+offset,t,R(t)+rad)});
+ const bright=(p)=>.31+.69*(p[3]+1)/2;
+ const rotNode=(i,t,r=0)=>P(A(i,t),t,R(t)+r);
+ const key=primes.map(p=>always.includes(p));
+ const lit=(i,j)=>sets[j].includes(primes[i]);
+ const nodes=[];
+ ctx.save();ctx.lineJoin='round';ctx.lineCap='round';ctx.fillStyle=rgb(bg);ctx.fillRect(0,0,1200,952);
+ halo([627,361],547,357,[6,63,124],.48); halo([577,601],514,328,[30,34,112],.44);
+ ctx.globalCompositeOperation='lighter';
+ let seed=127;const rnd=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+ for(let j=0;j<1280;j++){
+  let x=rnd()*1200,y=rnd()*952,b=rnd(),alpha=sin(PI*y/952)*sin(PI*x/1200); if(alpha<=0)continue;
+  if(j%100==0) halo([x,y],3,3,[93,160,255],.28*alpha);
+  dot([x,y],.15+b*b*.87,[137,202,255],alpha*(.12+.76*rnd()));
+ }
+ // Exterior fiducials and concentric reference arcs.
+ for(let side of [0,1]) {
+   const s=side*2-1,t=side+s*.057,c=side?[154,134,255]:cyan;
+   for(let [d,w,a] of [[8,.65,.19],[22,.8,.38],[29,.55,.25],[52,.5,.16]]){
+     path(ring(t,0,tau,R(side)+d,220),c,a,w);
+   }
+   for(let k=0;k<160;k++){
+     const a=k*tau/160,r=R(side)+28,major=k%8===0;
+     path([P(a,t,r),P(a,t,r+(major?13:k%2?4:7))],c,major?.65:.31,major?1.05:.73);
+   }
+   for(let [a,b] of [[.04,.44],[1.47,1.84],[3.36,3.58],[4.64,5.38]])path(ring(t,a,b,R(side)+22,44),c,.78,1.15);
+   for(let k=0;k<20;k++) {
+     let p=P(A(k,side),t,R(side)+10);
+     path([rotNode(k,side),p],key[k]?gold:c,key[k]?.32:.18,.7);
+   }
+ }
+ // Faint back wall, bright foreground. The profile and twist are design parameters.
+ for(let j=0;j<28;j++){
+   let t=j/27,c=color(t),a=active<0?1:active===j?1:.31;
+   path(ring(t,PI,tau),c,.175*a,.82);
+ }
+ for(let side of [0,1]){
+  const t=side, c=color(t);
+  halo(P(0,t,0),315,109,c,.06);
+  for(let k=1;k<=8;k++)path(ring(t,0,tau,R(t)-k*17,160),c,.032,.76);
+ }
+ // Fine continuous filaments encode angular positions, without extra points.
+ const fine=quality===0?60:120;
+ for(let a=0;a<fine;a++){
+   let f=a/fine*20,l=floor(f+.5)%20;
+   let strip=helix(f,0,1,0,0,60);
+   let opacity=key[l]?.046:.062;
+   path(strip,mix(indigo,cyan,.48),opacity,quality===0?.9:.62);
+ }
+ for(let j=0;j<27;j++){
+  const t=j/27,s=(j+1)/27, c=color(t);
+  for(let k=0;k<20;k++){
+   let i=k+.5,n=rotNode(i,(t+s)/2),b=bright(n);
+   const mode=(active===-1?1:.44)*(prime===0?1:.45);
+   if(quality>0)path([rotNode(k,t),rotNode(k+1,s)],c,.082*b*mode,.7);
+   if(quality>0)path([rotNode(k+1,t),rotNode(k,s)],c,.052*b*mode,.64);
+  }
+ }
+ for(let i=0;i<20;i++) {
+   const f=key[i], matches=prime===primes[i],v=prime===0||matches?1:.18;
+   const trace=helix(i),tint=f?gold:[87,184,255];
+   if(f||matches) {
+    for(const [w,a] of [[20,.035],[10,.05],[4,.13]])path(trace,tint,a*v,w);
+    for(let j of [-1,1])path(helix(i,0,1,j*.014),tint,.23*v,.78)
+   }
+   for(let j=0;j<27;j++){
+    const t=j/27,s=(j+1)/27, c=f?gold:color(t),marker=lit(i,j)&&lit(i,j+1);
+    const b=bright(rotNode(i,(t+s)/2)),l=v*b*(active<0?1:.57);
+    const pts=helix(i,t,s,0,0,5);
+    if(marker&&!f)path(pts,c,.091*l,5.2);
+    path(pts,c,(f?.92:marker?.66:.22)*l,matches?2.65:f?1.68:marker?1.1:.73);
+   }
+ }
+ for(let j=27;j>=0;j--){
+   const t=j/27,c=color(t),sel=active===j;
+   const fade=(active<0||sel?1:.16)*(prime===0?1:.45);
+   let front=ring(t,0,PI),whole=ring(t,0,tau,R(t),205);
+   if(j===0||j===27||sel){
+     path(whole,c,.11*fade,11);path(whole,c,.23*fade,4.5);path(whole,sel?ice:c,.81*fade,sel?2.45:1.2);
+   }
+   path(front,c,.066*fade,4.7);path(front,c,.61*fade,1.1);
+   for(let i=0;i<20;i++){
+    const p=rotNode(i,t);nodes.push({p,i,j,good:lit(i,j),must:key[i],prime:primes[i]});
+   }
+ }
+ // Back-to-front point drawing with soft light falloff and a solid core.
+ nodes.sort((a,b)=>a.p[2]-b.p[2]);
+ for(const n of nodes){
+   const {p,i,j,must,good}=n, t=j/27,sel=active===j||prime===n.prime,k=(active<0||active===j?1:.16)*(prime===0||prime===n.prime?1:.18);
+   const b=bright(p), a=k*(.13+.87*b);
+   const c=must?gold:color(t),r=(must?5.5:4.5)*(.48+.54*b)*(sel?1.24:1);
+   if(!good){if(sel||active<0){ctx.beginPath();ctx.arc(p[0],p[1],sel?3.4:1.9,0,tau);ctx.strokeStyle=rgb(c,(sel?1:.38)*a);ctx.lineWidth=sel?1.25:.84;ctx.stroke()}continue}
+   if(k>.25) {
+    halo(p,r*4.3,r*4.3,c,(must?.51:.41)*a);
+    halo(p,r*7.8,r*.75,c,.19*a);
+   }
+   ctx.globalCompositeOperation='source-over';
+   dot(p,r,c,a);dot(p,r*.57,must?cream:ice,min(1,1.16*a));
+   ctx.globalCompositeOperation='lighter';
+   if((j===0||j===27||sel)&&must&&k>.25) {
+    halo(p,62,1.38,gold,.5*a);halo(p,1.2,23,gold,.44*a)
+   }
+ }
+ // A handful of optical flares on existing lit points.
+ for(const [i,j] of [[4,0],[9,27],[19,14],[12,8],[4,19],[12,27],[9,5]]){
+  const p=rotNode(i,j/27),v=bright(p)**2*(prime===0||prime===primes[i]?1:.03)*(active<0||active===j?1:0);
+  if(v<.07)continue;
+  halo(p,52,52,[255,138,30],v*.19);halo(p,65,1.9,gold,v*.76);halo(p,1.2,21,gold,v*.56);
+ }
+ ctx.restore();return {nodes,P,rotNode};
+}
+if(typeof module!=='undefined')module.exports=drawSculpture;
+
+const el=s=>document.getElementById(s),canvas=el('view'),ctx=canvas.getContext('2d',{alpha:false});
+el('phash').textContent=data.pdfSHA;el('zhash').textContent=data.zipSHA;
+let marks='';data.qr.forEach((r,y)=>r.forEach((v,x)=>{if(v)marks+='M'+(x+4)+' '+(y+4)+'h1v1h-1z'}));
+el('qr').innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges"><rect width="41" height="41" fill="white"/><path fill="#020712" d="'+marks+'"/></svg>';
+const prefersReduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let angle=0,tilt=.368,roll=.205,active=-1,prime=0,playing=!prefersReduced,view=null,drag=null,dirty=true,last=0,frame=0;
+function pause(play){playing=play;el('play').textContent=playing?'Pause':'Play';el('play').setAttribute('aria-label',playing?'Pause rotation':'Start rotation');last=0;dirty=true}
+function choose(j,p=0){active=j;prime=p;dirty=true;el('tip').hidden=true;update()}
+function update(){
+ el('label').textContent=prime?'Prime '+prime:active===-1?'All 28 sets':'Set '+String(active+1).padStart(2,'0')+' of 28';
+ el('ring').value=String(active+1);
+ el('ring').setAttribute('aria-valuetext',active===-1?'All sets':'Set '+(active+1));
+ data.primes.forEach((p,i)=>{
+  const b=el('p'+p);b.classList.toggle('out',active!==-1&&!data.sets[active].includes(p));b.classList.toggle('in',active!==-1&&data.sets[active].includes(p));b.setAttribute('aria-pressed',String(p===prime))
+ });
+ const out=el('readout');
+ if(prime){let count=data.freq[data.primes.indexOf(prime)];out.innerHTML='<strong>'+prime+'</strong> appears in '+count+' of 28 minimum sets. '+(count===28?'It is required for this pool of 20 primes.':count===1?'Only set '+(data.sets.findIndex(r=>r.includes(prime))+1)+' contains it.':count===27?'Only set '+(data.sets.findIndex(r=>!r.includes(prime))+1)+' omits it.':(28-count)+' sets omit it.')}
+ else if(active>=0){out.innerHTML='The 13 primes in set '+(active+1)+'<span class="seq">'+data.sets[active].map(p=>data.always.includes(p)?'<strong>'+p+'</strong>':p).join(' · ')+'</span>'}
+ else out.innerHTML='Every set contains <strong>17, 37, 47 and 79</strong>. Prime 61 appears in 27 sets, while 41 appears only once.';
+}
+data.primes.forEach((p,i)=>{
+ const b=document.createElement('button');b.id='p'+p;b.className='tile'+(data.always.includes(p)?' must':'');
+ b.setAttribute('aria-label','Prime '+p+', in '+data.freq[i]+' of 28 sets');
+ b.innerHTML='<span class="pair"><strong>'+p+'</strong><small>'+data.freq[i]+'</small></span><span class="meter"><i style="width:'+100*data.freq[i]/28+'%"></i></span>';
+ b.onclick=()=>{choose(-1,prime===p?0:p);pause(false)};
+ el('chart').appendChild(b)
+});
+el('play').onclick=()=>pause(!playing);
+el('reset').onclick=()=>{angle=0;tilt=.368;roll=.205;choose(-1);pause(!prefersReduced)};
+el('all').onclick=()=>choose(-1);
+function selectRing(j){choose(j);pause(false)}
+el('ring').oninput=e=>selectRing(+e.target.value-1);
+el('prev').onclick=()=>selectRing(active<=0?27:active-1);
+el('next').onclick=()=>selectRing((active+1)%28);
+function resize(){
+ let width=Math.max(480,Math.min(1700,Math.round(canvas.getBoundingClientRect().width*Math.min(devicePixelRatio||1,2))));
+ canvas.width=width;canvas.height=Math.round(width*952/1200);ctx.setTransform(width/1200,0,0,canvas.height/952,0,0);dirty=true
+}
+function paint(){
+ view=drawSculpture(ctx,data,{angle,tilt,roll,active,prime,quality:playing||drag?0:1});
+ dirty=false
+}
+function loop(now){
+ if(playing&&!document.hidden&&canvas.getBoundingClientRect().bottom>0){
+  if(last>0)angle+=.000218*Math.min(80,now-last);
+  last=now;dirty=true;
+ }
+ if(dirty&&now-frame>30){paint();frame=now}
+ requestAnimationFrame(loop)
+}
+function near(e){
+ if(!view)return null;
+ const b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*1200/b.width,y=(e.clientY-b.top)*952/b.height;
+ let best=null,dist=Math.max(11,12*1200/b.width);
+ for(let n of view.nodes){if(!n.good||(active>=0&&n.j!==active)||(prime&&n.prime!==prime))continue;
+ let z=Math.hypot(x-n.p[0],y-n.p[1]);if(z<dist){dist=z;best=n}}
+ return best
+}
+function hover(e){
+ const found=near(e),tip=el('tip');tip.hidden=!found;
+ if(found){
+ const b=canvas.getBoundingClientRect();tip.textContent='Set '+(found.j+1)+' · Prime '+found.prime;tip.style.left=Math.max(0,Math.min(b.width-tip.offsetWidth,e.clientX-b.left+14))+'px';tip.style.top=Math.max(0,e.clientY-b.top-41)+'px'
+ }
+}
+canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,a:angle,t:tilt,moved:false};canvas.setPointerCapture(e.pointerId);pause(false);el('tip').hidden=true};
+canvas.onpointermove=e=>{
+ if(!drag){if(e.pointerType==='mouse'&&!playing)hover(e);return}
+ let dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(Math.hypot(dx,dy)>4)drag.moved=true;
+ if(drag.moved){angle=drag.a+dx*5.3/canvas.clientWidth;tilt=Math.max(-.445,Math.min(.445,drag.t+dy*1.38/canvas.clientHeight));dirty=true}
+};
+canvas.onpointerup=e=>{if(drag&&!drag.moved){const n=near(e);if(n)choose(n.j);else choose(-1)}drag=null;dirty=true};
+canvas.onpointercancel=()=>{drag=null;dirty=true};canvas.onpointerleave=()=>el('tip').hidden=true;
+canvas.onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight','ArrowDown','ArrowUp',' ','Escape'].includes(e.key))return;
+ e.preventDefault();
+ if(e.key===' '){pause(!playing);return}
+ pause(false);if(e.key==='Escape')choose(-1);if(e.key==='ArrowLeft')angle-=.11;if(e.key==='ArrowRight')angle+=.11;
+ if(e.key==='ArrowUp')tilt=Math.min(.445,tilt+.04);if(e.key==='ArrowDown')tilt=Math.max(-.445,tilt-.04);
+};
+window.addEventListener('resize',resize);resize();update();pause(playing);paint();requestAnimationFrame(loop);
+</script></body></html>
