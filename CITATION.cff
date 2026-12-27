@@ -1,13 +1,13 @@
 cff-version: "1.2.0"
 message: >-
-  Please cite the Paper XX R07 preprint when using this supplement.
-  CC BY-NC-ND 4.0 applies only to Paper_XX_R07.pdf.
+  Please cite the Paper XX R08 preprint when using this supplement.
+  CC BY-NC-ND 4.0 applies only to Paper_XX_R08.pdf.
   The PolyForm Noncommercial License 1.0.0 applies only to the authors'
-  original software in Paper_XX_R07_Supplement.zip.
+  original software in Paper_XX_R08_Supplement.zip.
   Third-party materials retain their respective terms.
 type: software
-title: "Conductor windows and saturation at two for rational points on elliptic curves (computational supplement)"
-version: "R07"
+title: "Conductor windows and saturation at two for rational points on elliptic curves (computational supplement with Lean 4 certificates)"
+version: "R08"
 repository-code: "https://github.com/eit-orbitos/bsd-conductor-windows"
 authors:
   - family-names: Mladenovski
@@ -15,7 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-8343-662X"
   - family-names: Mladenski
     given-names: Mihail
-doi: "10.5281/zenodo.25672177"
+doi: "10.5281/zenodo.25672880"
 preferred-citation:
   type: article
   title: "Conductor windows and saturation at two for rational points on elliptic curves"
@@ -26,5 +26,5 @@ preferred-citation:
     - family-names: Mladenski
       given-names: Mihail
   year: 2026
-  notes: "Preprint, Paper XX, R07."
-  doi: "10.5281/zenodo.25672177"
+  notes: "Preprint, Paper XX, R08. See Appendix B for the finite Lean certificate."
+  doi: "10.5281/zenodo.25672880"
