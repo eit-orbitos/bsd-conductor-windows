@@ -2,18 +2,23 @@
 
 **Toni Mladenovski and Mihail Mladenski** · EIT Networks LLC, USA
 
-[Poster and animation · Zenodo](https://doi.org/10.5281/zenodo.25672661) · [Paper XX · R07](https://doi.org/10.5281/zenodo.25672177) · [Author ORCID](https://orcid.org/0009-0009-8343-662X)
+[Poster and animation · Zenodo](https://doi.org/10.5281/zenodo.25672661) · [Paper XX · R08](https://doi.org/10.5281/zenodo.25672880) · [Author ORCID](https://orcid.org/0009-0009-8343-662X)
 
-[Open the clickable poster](https://eit-orbitos.github.io/bsd-conductor-windows/) · [Scan a large QR code](https://eit-orbitos.github.io/bsd-conductor-windows/#scan) · [Paper XX · R08 with Lean](https://doi.org/10.5281/zenodo.25672880)
+[Open the clickable poster](https://eit-orbitos.github.io/bsd-conductor-windows/) · [Scan a large QR code](https://eit-orbitos.github.io/bsd-conductor-windows/#scan)
 
 Each ring shows one of the 28 smallest sets of primes that work for all 145 selected models in *Conductor windows and saturation at two for rational points on elliptic curves*. Read across the 20 prime positions. Each ring lights up 13 positions. The four gold columns (17, 37, 47 and 79) light up in every ring. The prime 41 appears in only one ring.
 
-Tap the image or scan the large code to open the R07 preprint. For separate links to the paper, the poster and ORCID, use the [clickable edition](https://eit-orbitos.github.io/bsd-conductor-windows/).
+Tap the poster or scan its QR code to open Paper XX R08 on Zenodo. Appendix B describes the Lean 4 checks for Proposition 10.
 
-[![Poster with 28 rings and large QR code linking to the original R07 preprint](Paper_XX_Mobile.png)](https://doi.org/10.5281/zenodo.25672177)
+[![Holographic poster with a QR code for Paper XX R08](../docs/Paper_XX_Hologram_R08.png)](https://doi.org/10.5281/zenodo.25672880)
 
-- [Mobile PDF](Paper_XX_Mobile.pdf) · [Mobile PNG](Paper_XX_Mobile.png) · [QR image](Paper_XX_R07_QR.png)
+- [R08 mobile PNG](../docs/Paper_XX_Hologram_R08.png) · [High-resolution PNG](../docs/Paper_XX_Hologram_R08_HD.png) · [R08 QR image](../docs/Paper_XX_R08_QR.png)
 
+## Original poster and animation
+
+The [original clickable poster](https://eit-orbitos.github.io/bsd-conductor-windows/r07.html) and its QR code open [Paper XX R07](https://doi.org/10.5281/zenodo.25672177).
+
+- [R07 mobile PDF](Paper_XX_Mobile.pdf) · [R07 mobile PNG](Paper_XX_Mobile.png) · [R07 QR image](Paper_XX_R07_QR.png)
 - [A2 poster](Paper_XX_Hologram_A2.pdf) and [300 dpi PNG](Paper_XX_Hologram_300dpi.png)
 - [20-second silent animation](Paper_XX_Hologram.mp4)
 - [Interactive HTML](Paper_XX_Hologram.html) · Download the raw file and open it locally to explore the rings.

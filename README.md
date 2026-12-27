@@ -20,8 +20,8 @@ From the repository root, run `bash lean/check.sh` with Lean 4.20.0 and Python 3
 
 [Open the clickable poster](https://eit-orbitos.github.io/bsd-conductor-windows/) · [Enlarge the QR code](https://eit-orbitos.github.io/bsd-conductor-windows/#scan) · [Zenodo poster and video](https://zenodo.org/records/25672661) · [Poster files](poster/)
 
-Tap the image or its QR code to open the original R07 preprint on Zenodo. The revised preprint with Lean is linked above.
+Tap the poster or scan its QR code to open R08 on Zenodo. [Download the R08 PNG](docs/Paper_XX_Hologram_R08_HD.png) · [Original R07 poster](https://eit-orbitos.github.io/bsd-conductor-windows/r07.html)
 
-[![Mobile poster with enlarged QR code for the R07 preprint](poster/Paper_XX_Mobile.png)](https://doi.org/10.5281/zenodo.25672177)
+[![Holographic poster with QR code for Paper XX R08](docs/Paper_XX_Hologram_R08.png)](https://doi.org/10.5281/zenodo.25672880)
 
 The preprints, poster artwork and video are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The authors’ original software is licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Third-party material retains its own terms.
