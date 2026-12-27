@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070e1b">
+<title>NOVA Q · Research papers I–XXII · Mladenovski and Mladenski</title>
+<meta name="description" content="Browse 22 NOVA Q papers by Toni Mladenovski and Mihail Mladenski. Read PDFs, enlarge holographic posters, scan their DOI codes and compare file checksums.">
+<style>
+:root{color-scheme:dark;--ink:#f3f7ff;--pale:#c6d3e6;--muted:#a6bad3;--cyan:#71eff1;--gold:#ffcc89;--base:#070e1b;--panel:#0b1729;--rule:#2b405a;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+body:has(dialog[open]){overflow:hidden}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer}
+a{color:inherit;text-underline-offset:.22em}
+a:hover{color:var(--cyan)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+p,h1,h2{margin:0}
+[hidden],.js{display:none!important}
+html.enabled .js:not([hidden]){display:flex!important}
+.sr,.skip:not(:focus){position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:absolute;z-index:10;background:var(--cyan);color:var(--base);padding:.5rem 1rem}
+.wrap{max-width:86rem;padding-inline:clamp(.9rem,3.3vw,3rem);margin:auto}
+header{background:radial-gradient(ellipse 42% 85% at 74% 50%,#10294289,transparent),linear-gradient(100deg,#0b1427,#070e1e);border-bottom:1px solid var(--rule)}
+.top,.brand,.top nav,.caption,.actions,.controls,.footer,.modal-nav,.view-links{display:flex;align-items:center;flex-wrap:wrap}
+.top,.footer,.caption,.controls,.modal-nav{justify-content:space-between;gap:.6rem}
+.top{min-height:4.8rem;padding-block:.6rem;border-bottom:1px solid var(--rule)}
+.brand{gap:.62rem;font-size:1.05rem;letter-spacing:.1em;font-weight:750}
+.brand svg{width:2.3rem;color:var(--cyan)}
+.brand small{font:500 .77rem var(--mono);color:var(--muted);border-left:1px solid var(--rule);padding-left:.9rem;letter-spacing:.06em}
+.top nav{gap:1.6rem;color:var(--pale);font-size:.86rem}
+.top nav a,.footer a{display:inline-flex;align-items:center;min-height:2.7rem;gap:.35rem}
+.hero{position:relative;overflow:hidden;padding:clamp(1.5rem,3vw,2.8rem) 0}
+.orbital{position:absolute;right:-1.5%;height:110%;top:-5%;width:43%;pointer-events:none}
+.hero-text{position:relative;width:68%}
+h1{font:400 clamp(2.45rem,5vw,4.65rem)/1.06 var(--serif);letter-spacing:-.043em;text-wrap:balance}
+h1 em{color:var(--cyan);font-weight:400;white-space:nowrap}
+.hero .byline{color:var(--pale);font-size:clamp(.9rem,1.5vw,1.05rem);margin-top:.95rem}
+.kicker,.topic,.anchor,.hashes p,.version,.counter,.modal-nav h2{font-family:var(--mono)}
+.kicker,.topic,.anchor,.modal-nav h2{text-transform:uppercase;letter-spacing:.09em}
+.kicker{font-size:.78rem;color:var(--gold);margin-bottom:.65rem}
+.controls{gap:.75rem;align-items:center;padding-block:1.22rem}
+.search{flex:1 1 20rem;position:relative}
+.search svg{position:absolute;left:.9rem;top:calc(50% - 10px);color:var(--muted);pointer-events:none}
+input,select,.view-links button,.modal-nav button{border:1px solid #435672;background:#0c192b;border-radius:.42rem;min-height:3rem;padding:.6rem .9rem}
+select{max-width:100%;font-size:.9rem}
+input{padding-left:2.8rem;width:100%}
+input::placeholder{color:#a9bad0;opacity:1}
+.counter{color:var(--muted);font-size:.86rem;text-align:right;min-width:6.3rem}
+.how{font-size:.94rem;color:var(--pale);padding-bottom:1.1rem}
+#results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem}
+article{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:.85rem;padding:clamp(1rem,1.9vw,1.5rem);min-width:0;scroll-margin-top:1rem}
+article:target{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan)}
+.caption{margin-bottom:1rem}
+.anchor{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--cyan);font-size:.88rem;font-weight:600}
+.anchor span{color:var(--muted);font-weight:400;border-right:1px solid #46566d;padding-right:.65rem}
+.version{font-size:.78rem;color:var(--muted)}
+.entry{display:grid;grid-template-columns:34% minmax(0,1fr);gap:clamp(1rem,1.7vw,1.45rem);align-items:start;flex:1}
+.thumbnail{display:block;position:relative;border-radius:.42rem;overflow:hidden;background:#040b18;border:1px solid #304961;cursor:zoom-in}
+.thumbnail img,.hero svg,.stage img,.stage svg{display:block}
+.thumbnail img{width:100%;height:auto}
+.thumbnail span{position:absolute;bottom:.35rem;left:.35rem;padding:.3rem;display:grid;place-items:center;background:#081223de;border:1px solid #52637c;border-radius:4px}
+.thumbnail:hover,.actions a:hover,.actions button:hover,.view-links a:hover,.view-links button:hover,.modal-nav button:hover{border-color:var(--cyan);color:var(--cyan)}
+.bibliography{min-width:0;align-self:center}
+.topic{font-size:.77rem;color:var(--gold);line-height:1.4;margin-bottom:.63rem}
+article h2{font:400 clamp(1.32rem,1.84vw,1.72rem)/1.12 var(--serif);letter-spacing:-.018em;overflow-wrap:anywhere;text-wrap:pretty}
+article h2 a{text-decoration:none}
+article h2 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.insight{font-size:.935rem;color:var(--pale);margin-top:.9rem;line-height:1.45}
+.doi,.modal-doi{display:inline-block;overflow-wrap:anywhere;color:var(--cyan);font:500 .84rem/1.5 var(--mono);margin-top:.95rem}
+.actions,.view-links{gap:.55rem}
+.actions{margin-top:1.1rem}
+.actions a,.actions button,.view-links a,.view-links button,.modal-nav button{display:inline-flex;align-items:center;justify-content:center;gap:.43rem;color:var(--ink);font-weight:610;font-size:.88rem;border:1px solid #405670;border-radius:.35rem;text-decoration:none;padding:.55rem .84rem;min-height:2.75rem;background:transparent}
+.actions .primary,.view-links .primary{color:#051d24;background:var(--cyan);border-color:var(--cyan)}
+.actions .primary:hover,.view-links .primary:hover{background:#bdfcfc;color:#051d24}
+.actions .github{border:0;color:var(--muted);margin-left:auto;padding-inline:.3rem}
+.hashes{border-top:1px solid var(--rule);margin-top:1rem;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:.42rem .9rem;padding-top:.92rem}
+.hashes p{font-size:.715rem;color:var(--muted);letter-spacing:.015em;white-space:nowrap}
+.hashes strong{color:var(--pale);font-weight:600}
+.hashes code{font:400 .775rem/1.4 var(--mono);color:var(--pale);overflow-wrap:anywhere;user-select:all}
+.footer{font-size:.87rem;color:var(--muted);padding-block:1.3rem;border-top:1px solid var(--rule);margin-top:1.5rem}
+.empty{padding:3rem 1.25rem;text-align:center;background:var(--panel);color:var(--pale)}
+dialog{background:var(--base);color:var(--ink);border:1px solid var(--rule);border-radius:.85rem;width:min(67rem,calc(100% - 1rem));max-width:none;max-height:96vh;max-height:96dvh;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#010613df}
+.modal-nav{position:sticky;top:0;background:var(--base);padding:.65rem 1rem;border-bottom:1px solid var(--rule);z-index:2}
+.modal-nav h2{font-size:.95rem;font-weight:500;color:var(--cyan);line-height:1.2}
+.modal-body{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(16rem,1fr);gap:clamp(1.2rem,3vw,2.3rem);align-items:center;padding:1.2rem}
+.stage{display:grid;justify-items:center}
+.stage img{width:min(100%,43vh);height:auto}
+.stage svg{width:min(100%,30rem);height:auto}
+.modal-side h3{font:400 clamp(1.4rem,2.25vw,2rem)/1.18 var(--serif);margin:0}
+.modal-side p{font-size:.93rem;color:var(--pale);margin-block:.9rem}
+.modal-doi{margin:.1rem 0 1.2rem}
+@media(max-width:68rem){#results{grid-template-columns:minmax(0,1fr)}.wrap{max-width:54rem}.entry{grid-template-columns:minmax(10rem,28%) minmax(0,1fr);gap:1.45rem}article h2{font-size:clamp(1.36rem,3.5vw,1.82rem)}.orbital{width:35%}.hashes{gap:.45rem 1.2rem}.hero-text{width:72%}}
+@media(max-width:47rem){
+ .brand small{display:none}.top nav{gap:1rem}.top{gap:.22rem;min-height:4rem}
+ .controls{gap:.6rem}.search{flex:1 0 100%}.controls select{flex-grow:1}.counter{min-width:0}
+ .hero-text{width:100%}.orbital{display:none!important}.modal-body{grid-template-columns:minmax(0,1fr);gap:1rem;padding:.8rem}
+ .stage img{width:min(100%,22rem)}.stage svg{width:min(100%,24rem)}
+ .modal-side h3{font-size:1.3rem}.modal-nav{padding:.5rem .75rem}
+ .modal-nav button{padding:.42rem .65rem}
+}
+@media(max-width:36rem){
+ .caption{margin-bottom:.9rem}.anchor{font-size:.79rem;gap:.48rem}.version{font-size:.73rem}
+ .entry{grid-template-columns:minmax(0,35%) minmax(0,1fr);gap:.7rem .95rem}
+ .bibliography{display:contents}.topic{grid-column:2;grid-row:1;margin:0;align-self:end;font-size:.7rem}
+ .thumbnail{grid-row:1/3;align-self:center}.insight,.doi{grid-column:1/-1;margin:0}
+ article h2{grid-column:2;grid-row:2;font-size:clamp(1.15rem,4.65vw,1.5rem)}
+ .actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.actions .github{margin:0;border:1px solid #405670}
+ .hashes{grid-template-columns:minmax(0,1fr);gap:.16rem}.hashes p+p,.hashes p:nth-of-type(2){margin-top:.35rem}
+ .hashes code{font-size:.81rem}.top nav{gap:.95rem;font-size:.8rem}
+ .how{font-size:.86rem}.hero .byline{font-size:.92rem}.caption{gap:.35rem}
+}
+@media(max-width:25rem){.hashes code{font-size:.75rem}.brand{font-size:.92rem}.brand svg{width:1.88rem}.top nav{gap:.8rem}.top{padding-block:.36rem}.controls select{font-size:.83rem;padding-inline:.55rem}.counter{font-size:.77rem}.hero .byline{font-size:.86rem}}
+@media print{header nav,.controls,.actions,.thumbnail span,.footer,.how,.orbital,.skip,dialog{display:none!important}*{color:#000!important;background:#fff!important}#results{display:block}article{break-inside:avoid;margin-block:1rem;border:1px solid #ccc}.entry{grid-template-columns:23% 1fr}body{font-size:10pt}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#catalog">Skip to papers</a>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.35"><ellipse cx="22" cy="22" rx="20" ry="7" transform="rotate(-18 22 22)"/><ellipse cx="22" cy="22" rx="20" ry="7" transform="rotate(42 22 22)"/><ellipse cx="22" cy="22" rx="20" ry="7" transform="rotate(102 22 22)"/><circle cx="22" cy="22" r="2.8" fill="#ffcc89" stroke="none"/></svg>NOVA Q <small>EIT NETWORKS LLC</small></div>
+   <nav aria-label="Research links"><a href="https://orcid.org/0009-0009-8343-662X" aria-label="Toni Mladenovski on ORCID">ORCID <span aria-hidden="true">↗</span></a><a href="SHA256SUMS.txt" download>SHA-256 manifest <span aria-hidden="true">↓</span></a></nav>
+  </div>
+  <div class="hero">
+   <svg class="orbital" aria-hidden="true" focusable="false" viewBox="0 0 520 235" fill="none"><ellipse cx="260" cy="117" rx="199.00" ry="23.00" transform="rotate(-21.00 260 117)" stroke="#91a3ff" stroke-width="1.25" opacity="0.35"/><ellipse cx="260" cy="117" rx="196.00" ry="24.42" transform="rotate(-19.16 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.36"/><ellipse cx="260" cy="117" rx="193.00" ry="25.84" transform="rotate(-17.32 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.37"/><ellipse cx="260" cy="117" rx="190.00" ry="27.26" transform="rotate(-15.48 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.37"/><ellipse cx="260" cy="117" rx="187.00" ry="28.68" transform="rotate(-13.65 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.38"/><ellipse cx="260" cy="117" rx="184.00" ry="30.10" transform="rotate(-11.81 260 117)" stroke="#91a3ff" stroke-width="1.25" opacity="0.39"/><ellipse cx="260" cy="117" rx="181.00" ry="31.52" transform="rotate(-9.97 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.40"/><ellipse cx="260" cy="117" rx="178.00" ry="32.94" transform="rotate(-8.13 260 117)" stroke="#91a3ff" stroke-width="0.85" opacity="0.40"/><ellipse cx="260" cy="117" rx="175.00" ry="34.35" transform="rotate(-6.29 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.41"/><ellipse cx="260" cy="117" rx="172.00" ry="35.77" transform="rotate(-4.45 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.42"/><ellipse cx="260" cy="117" rx="169.00" ry="37.19" transform="rotate(-2.61 260 117)" stroke="#bbaaff" stroke-width="1.25" opacity="0.43"/><ellipse cx="260" cy="117" rx="166.00" ry="38.61" transform="rotate(-0.77 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.44"/><ellipse cx="260" cy="117" rx="163.00" ry="40.03" transform="rotate(1.06 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.44"/><ellipse cx="260" cy="117" rx="160.00" ry="41.45" transform="rotate(2.90 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.45"/><ellipse cx="260" cy="117" rx="157.00" ry="42.87" transform="rotate(4.74 260 117)" stroke="#bbaaff" stroke-width="0.85" opacity="0.46"/><ellipse cx="260" cy="117" rx="154.00" ry="44.29" transform="rotate(6.58 260 117)" stroke="#bbaaff" stroke-width="1.25" opacity="0.47"/><ellipse cx="260" cy="117" rx="151.00" ry="45.71" transform="rotate(8.42 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.47"/><ellipse cx="260" cy="117" rx="148.00" ry="47.13" transform="rotate(10.26 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.48"/><ellipse cx="260" cy="117" rx="145.00" ry="48.55" transform="rotate(12.10 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.49"/><ellipse cx="260" cy="117" rx="142.00" ry="49.97" transform="rotate(13.94 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.50"/><ellipse cx="260" cy="117" rx="139.00" ry="51.39" transform="rotate(15.77 260 117)" stroke="#65d8ff" stroke-width="1.25" opacity="0.50"/><ellipse cx="260" cy="117" rx="136.00" ry="52.81" transform="rotate(17.61 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.51"/><ellipse cx="260" cy="117" rx="133.00" ry="54.23" transform="rotate(19.45 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.52"/><ellipse cx="260" cy="117" rx="130.00" ry="55.65" transform="rotate(21.29 260 117)" stroke="#65d8ff" stroke-width="0.85" opacity="0.53"/><ellipse cx="260" cy="117" rx="127.00" ry="57.06" transform="rotate(23.13 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.54"/><ellipse cx="260" cy="117" rx="124.00" ry="58.48" transform="rotate(24.97 260 117)" stroke="#5dfaf7" stroke-width="1.25" opacity="0.54"/><ellipse cx="260" cy="117" rx="121.00" ry="59.90" transform="rotate(26.81 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.55"/><ellipse cx="260" cy="117" rx="118.00" ry="61.32" transform="rotate(28.65 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.56"/><ellipse cx="260" cy="117" rx="115.00" ry="62.74" transform="rotate(30.48 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.57"/><ellipse cx="260" cy="117" rx="112.00" ry="64.16" transform="rotate(32.32 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.57"/><ellipse cx="260" cy="117" rx="109.00" ry="65.58" transform="rotate(34.16 260 117)" stroke="#5dfaf7" stroke-width="1.25" opacity="0.58"/><ellipse cx="260" cy="117" rx="106.00" ry="67.00" transform="rotate(36.00 260 117)" stroke="#5dfaf7" stroke-width="0.85" opacity="0.59"/><circle cx="254" cy="119" r="3" fill="#ffc480"/><circle cx="398" cy="72" r="2.7" fill="#85efff"/></svg>
+   <div class="hero-text"><p class="kicker">Open access &nbsp; / &nbsp; 22 papers &nbsp; / &nbsp; 235 pages</p>
+   <h1>Research papers <em>I–XXII</em></h1>
+   <p class="byline">Toni Mladenovski and Mihail Mladenski</p></div>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="catalog">
+ <div class="controls js" role="search" aria-label="Find a paper">
+  <label class="search"><span class="sr">Search by number, title, topic or DOI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L22 22"/></svg><input type="search" id="filter" placeholder="Number, title, topic or DOI" autocomplete="off" aria-controls="results"></label>
+  <select id="order" aria-label="Sort by"><option value="normal">Series order</option><option value="reverse">Highest first</option><option value="title">Title A–Z</option></select>
+  <select id="jump" aria-label="Jump to a paper"><option value="">Jump to…</option><option value="#paper-1">01 · I</option><option value="#paper-2">02 · II</option><option value="#paper-3">03 · III</option><option value="#paper-4">04 · IV</option><option value="#paper-5">05 · V</option><option value="#paper-6">06 · VI</option><option value="#paper-7">07 · VII</option><option value="#paper-8">08 · VIII</option><option value="#paper-9">09 · IX</option><option value="#paper-10">10 · X</option><option value="#paper-11">11 · XI</option><option value="#paper-12">12 · XII</option><option value="#paper-13">13 · XIII</option><option value="#paper-14">14 · XIV</option><option value="#paper-15">15 · XV</option><option value="#paper-16">16 · XVI</option><option value="#paper-17">17 · XVII</option><option value="#paper-18">18 · XVIII</option><option value="#paper-19">19 · XIX</option><option value="#paper-20">20 · XX</option><option value="#paper-21">21 · XXI</option><option value="#paper-22">22 · XXII</option></select>
+  <span role="status" id="count" class="counter" aria-live="polite">22 of 22</span>
+ </div>
+ <p class="how">Select a title to read the PDF or a poster to enlarge it. Each QR code opens the paper’s DOI on Zenodo.</p>
+ <div id="results">
+ <article id="paper-1" tabindex="-1" data-n="1" data-roman="I" aria-labelledby="title-1">
+ <div class="caption">
+  <a class="anchor" href="#paper-1" aria-label="Permanent link to Paper I"><span>01</span> Paper I</a>
+  <span class="version">R03-A1 &nbsp;·&nbsp; 9 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/01_Paper_I_Hologram.png" aria-label="Enlarge poster for Paper I">
+   <img src="posters/01_Paper_I_Hologram.png" width="1440" height="2520" loading="eager" fetchpriority="high" decoding="async" alt="Holographic poster for Paper I. Proof fidelity.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Proof fidelity</p>
+   <h2 id="title-1"><a href="pdf/01_Paper_I_R03-A1.pdf">Auditing Statement Fidelity in the Lean Formalizations of RH and Dirichlet GRH</a></h2>
+   <p class="insight">On 24 test pairs, a proof-based check gave 23 correct decisions and abstained once.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25303885" aria-label="Zenodo DOI for Paper I, 10.5281/zenodo.25303885">10.5281/zenodo.25303885 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper I">
+  <a class="primary" href="pdf/01_Paper_I_R03-A1.pdf" download aria-label="Download PDF for Paper I">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/01_Paper_I_Hologram.png" download aria-label="Download PNG poster for Paper I">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper I">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/01_Paper_I_R03_A1.pdf" aria-label="View Paper I PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>bd8569936aa541194b0817bfac33b346<wbr>ed09a8d48be427e7a48a4afcf8ef9d7c</code>
+  <p><strong>PNG</strong> SHA-256</p><code>b76a3cc9747136ada35dda75e61b0872<wbr>a3fbc668b4876abae42223e12985dbb2</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM17 4h1v1h-1zM23 4h3v1h-3zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h3v1h-3zM17 5h1v1h-1zM19 5h3v1h-3zM23 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM15 6h2v1h-2zM18 6h1v1h-1zM20 6h1v1h-1zM23 6h2v1h-2zM26 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h2v1h-2zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM17 8h1v1h-1zM19 8h3v1h-3zM27 8h2v1h-2zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h2v1h-2zM20 9h2v1h-2zM27 9h2v1h-2zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h2v1h-2zM19 11h1v1h-1zM21 11h1v1h-1zM24 11h2v1h-2zM5 12h2v1h-2zM8 12h1v1h-1zM10 12h2v1h-2zM14 12h5v1h-5zM21 12h3v1h-3zM25 12h1v1h-1zM28 12h1v1h-1zM30 12h1v1h-1zM32 12h5v1h-5zM4 13h3v1h-3zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h3v1h-3zM12 14h1v1h-1zM16 14h1v1h-1zM21 14h1v1h-1zM26 14h1v1h-1zM28 14h2v1h-2zM31 14h1v1h-1zM34 14h3v1h-3zM4 15h1v1h-1zM9 15h1v1h-1zM16 15h2v1h-2zM23 15h3v1h-3zM28 15h3v1h-3zM32 15h1v1h-1zM35 15h2v1h-2zM6 16h1v1h-1zM8 16h4v1h-4zM13 16h3v1h-3zM18 16h2v1h-2zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h4v1h-4zM13 17h2v1h-2zM16 17h1v1h-1zM18 17h2v1h-2zM21 17h1v1h-1zM23 17h1v1h-1zM25 17h2v1h-2zM30 17h2v1h-2zM36 17h1v1h-1zM7 18h1v1h-1zM10 18h5v1h-5zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM28 18h2v1h-2zM31 18h1v1h-1zM33 18h4v1h-4zM7 19h2v1h-2zM11 19h3v1h-3zM17 19h2v1h-2zM20 19h2v1h-2zM23 19h1v1h-1zM25 19h3v1h-3zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM5 20h3v1h-3zM10 20h3v1h-3zM16 20h1v1h-1zM18 20h3v1h-3zM22 20h1v1h-1zM25 20h2v1h-2zM28 20h3v1h-3zM4 21h1v1h-1zM8 21h1v1h-1zM12 21h3v1h-3zM16 21h1v1h-1zM18 21h1v1h-1zM20 21h2v1h-2zM25 21h1v1h-1zM29 21h3v1h-3zM36 21h1v1h-1zM4 22h2v1h-2zM10 22h1v1h-1zM12 22h3v1h-3zM17 22h2v1h-2zM21 22h2v1h-2zM24 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM4 23h1v1h-1zM6 23h4v1h-4zM12 23h3v1h-3zM19 23h1v1h-1zM21 23h1v1h-1zM24 23h4v1h-4zM29 23h4v1h-4zM36 23h1v1h-1zM4 24h3v1h-3zM8 24h1v1h-1zM10 24h3v1h-3zM15 24h1v1h-1zM17 24h3v1h-3zM21 24h1v1h-1zM23 24h2v1h-2zM26 24h2v1h-2zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h1v1h-1zM6 25h2v1h-2zM11 25h1v1h-1zM14 25h3v1h-3zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h1v1h-1zM6 26h2v1h-2zM9 26h2v1h-2zM12 26h1v1h-1zM16 26h2v1h-2zM20 26h1v1h-1zM23 26h3v1h-3zM29 26h2v1h-2zM32 26h1v1h-1zM35 26h2v1h-2zM5 27h1v1h-1zM8 27h1v1h-1zM11 27h2v1h-2zM15 27h2v1h-2zM19 27h2v1h-2zM24 27h3v1h-3zM29 27h1v1h-1zM36 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h2v1h-2zM14 28h2v1h-2zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h3v1h-3zM16 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM26 29h3v1h-3zM32 29h2v1h-2zM35 29h2v1h-2zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h5v1h-5zM24 30h2v1h-2zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM36 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h4v1h-4zM18 31h1v1h-1zM21 31h1v1h-1zM23 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM18 32h1v1h-1zM20 32h3v1h-3zM28 32h6v1h-6zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM13 33h4v1h-4zM18 33h1v1h-1zM20 33h2v1h-2zM23 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM32 33h1v1h-1zM34 33h3v1h-3zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h3v1h-3zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h6v1h-6zM19 35h1v1h-1zM23 35h1v1h-1zM25 35h2v1h-2zM28 35h1v1h-1zM32 35h1v1h-1zM35 35h1v1h-1zM4 36h7v1h-7zM14 36h1v1h-1zM16 36h4v1h-4zM22 36h1v1h-1zM25 36h2v1h-2zM28 36h3v1h-3zM32 36h1v1h-1zM35 36h2v1h-2z"/></svg></template>
+</article><article id="paper-2" tabindex="-1" data-n="2" data-roman="II" aria-labelledby="title-2">
+ <div class="caption">
+  <a class="anchor" href="#paper-2" aria-label="Permanent link to Paper II"><span>02</span> Paper II</a>
+  <span class="version">R03 &nbsp;·&nbsp; 5 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/02_Paper_II_Hologram.png" aria-label="Enlarge poster for Paper II">
+   <img src="posters/02_Paper_II_Hologram.png" width="1440" height="2520" loading="eager" fetchpriority="high" decoding="async" alt="Holographic poster for Paper II. Rank evidence.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Rank evidence</p>
+   <h2 id="title-2"><a href="pdf/02_Paper_II_R03.pdf">Auditing Rank and Leading-Coefficient Evidence for Elliptic Curves of Conductor Below 1,000,000</a></h2>
+   <p class="insight">The audit covers 23,661 models. Coverage above the first 500,000 conductors is incomplete.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25303922" aria-label="Zenodo DOI for Paper II, 10.5281/zenodo.25303922">10.5281/zenodo.25303922 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper II">
+  <a class="primary" href="pdf/02_Paper_II_R03.pdf" download aria-label="Download PDF for Paper II">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/02_Paper_II_Hologram.png" download aria-label="Download PNG poster for Paper II">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper II">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/Paper_II_R03/Paper_II_R03_N1M.pdf" aria-label="View Paper II PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>3abe60084b327a21c26c7109652c7937<wbr>26cb754afb5657e8f1d0e4bbf6576c0c</code>
+  <p><strong>PNG</strong> SHA-256</p><code>c158d5441e3fdb5d8dec7ee4d87b92a0<wbr>756134d2b5a7e9ee1e1f59efd13a68e8</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM23 4h3v1h-3zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM17 5h3v1h-3zM21 5h1v1h-1zM25 5h4v1h-4zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM16 6h1v1h-1zM20 6h2v1h-2zM23 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM18 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h1v1h-1zM17 9h2v1h-2zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM17 11h1v1h-1zM19 11h3v1h-3zM23 11h4v1h-4zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM19 12h1v1h-1zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h3v1h-3zM14 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM20 14h2v1h-2zM23 14h1v1h-1zM25 14h1v1h-1zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM6 15h1v1h-1zM8 15h2v1h-2zM12 15h1v1h-1zM15 15h3v1h-3zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h3v1h-3zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h3v1h-3zM15 16h1v1h-1zM19 16h1v1h-1zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h2v1h-2zM13 17h6v1h-6zM21 17h1v1h-1zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM6 18h1v1h-1zM9 18h2v1h-2zM13 18h3v1h-3zM21 18h2v1h-2zM24 18h2v1h-2zM27 18h5v1h-5zM34 18h2v1h-2zM6 19h1v1h-1zM8 19h1v1h-1zM12 19h2v1h-2zM17 19h2v1h-2zM20 19h2v1h-2zM23 19h1v1h-1zM25 19h3v1h-3zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h6v1h-6zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM13 21h4v1h-4zM20 21h2v1h-2zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM8 22h3v1h-3zM12 22h3v1h-3zM17 22h1v1h-1zM24 22h3v1h-3zM30 22h1v1h-1zM34 22h3v1h-3zM6 23h4v1h-4zM11 23h2v1h-2zM19 23h2v1h-2zM22 23h6v1h-6zM30 23h2v1h-2zM35 23h2v1h-2zM7 24h1v1h-1zM9 24h3v1h-3zM14 24h1v1h-1zM16 24h4v1h-4zM22 24h2v1h-2zM26 24h1v1h-1zM35 24h2v1h-2zM9 25h1v1h-1zM11 25h2v1h-2zM15 25h2v1h-2zM18 25h1v1h-1zM21 25h4v1h-4zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h7v1h-7zM12 26h1v1h-1zM14 26h2v1h-2zM19 26h2v1h-2zM24 26h3v1h-3zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h5v1h-5zM12 27h1v1h-1zM18 27h2v1h-2zM21 27h1v1h-1zM25 27h3v1h-3zM29 27h2v1h-2zM33 27h1v1h-1zM4 28h1v1h-1zM9 28h2v1h-2zM14 28h1v1h-1zM18 28h4v1h-4zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h2v1h-2zM16 29h1v1h-1zM18 29h1v1h-1zM21 29h3v1h-3zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h2v1h-2zM19 30h2v1h-2zM22 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h5v1h-5zM22 31h2v1h-2zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM20 32h2v1h-2zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h5v1h-5zM19 33h2v1h-2zM22 33h4v1h-4zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h4v1h-4zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-3" tabindex="-1" data-n="3" data-roman="III" aria-labelledby="title-3">
+ <div class="caption">
+  <a class="anchor" href="#paper-3" aria-label="Permanent link to Paper III"><span>03</span> Paper III</a>
+  <span class="version">RC4 &nbsp;·&nbsp; 5 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/03_Paper_III_Hologram.png" aria-label="Enlarge poster for Paper III">
+   <img src="posters/03_Paper_III_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper III. Isogeny rigidity.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Isogeny rigidity</p>
+   <h2 id="title-3"><a href="pdf/03_Paper_III_RC4.pdf">Exact Isogeny-Quotient Rigidity and a Marked Mordell–Weil Atlas for Rank-Two Elliptic Curves (N &lt; 500,000)</a></h2>
+   <p class="insight">Two methods agreed on all 1,902 local factors for 288 directed 2-isogenies.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25303977" aria-label="Zenodo DOI for Paper III, 10.5281/zenodo.25303977">10.5281/zenodo.25303977 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper III">
+  <a class="primary" href="pdf/03_Paper_III_RC4.pdf" download aria-label="Download PDF for Paper III">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/03_Paper_III_Hologram.png" download aria-label="Download PNG poster for Paper III">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper III">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/03_Paper_III_RC4.pdf" aria-label="View Paper III PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>ba317b5609f6f8153ccca544eeb29cdc<wbr>8eab1022e464a56524cd0ad747199e3a</code>
+  <p><strong>PNG</strong> SHA-256</p><code>8aba756e7724c807673ce4d5eea6a613<wbr>f3defff671301f99c2eb860d1389f6aa</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM17 4h1v1h-1zM23 4h3v1h-3zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM25 5h4v1h-4zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM16 6h2v1h-2zM20 6h2v1h-2zM23 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h4v1h-4zM17 7h2v1h-2zM21 7h1v1h-1zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM18 8h4v1h-4zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM17 9h2v1h-2zM20 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM17 11h1v1h-1zM20 11h2v1h-2zM23 11h4v1h-4zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM4 13h3v1h-3zM8 13h2v1h-2zM11 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h3v1h-3zM14 14h1v1h-1zM16 14h2v1h-2zM20 14h2v1h-2zM23 14h1v1h-1zM25 14h2v1h-2zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM6 15h1v1h-1zM8 15h2v1h-2zM12 15h2v1h-2zM15 15h2v1h-2zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h5v1h-5zM32 15h2v1h-2zM35 15h1v1h-1zM6 16h2v1h-2zM10 16h3v1h-3zM15 16h1v1h-1zM19 16h2v1h-2zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h2v1h-2zM9 17h1v1h-1zM12 17h2v1h-2zM15 17h3v1h-3zM20 17h2v1h-2zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM9 18h8v1h-8zM20 18h3v1h-3zM24 18h2v1h-2zM27 18h5v1h-5zM34 18h2v1h-2zM7 19h2v1h-2zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h4v1h-4zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h3v1h-3zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM16 20h3v1h-3zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM14 21h4v1h-4zM20 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h2v1h-2zM21 22h1v1h-1zM24 22h2v1h-2zM30 22h1v1h-1zM34 22h3v1h-3zM5 23h5v1h-5zM11 23h4v1h-4zM17 23h1v1h-1zM19 23h7v1h-7zM27 23h1v1h-1zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM8 24h1v1h-1zM10 24h3v1h-3zM14 24h1v1h-1zM16 24h1v1h-1zM18 24h3v1h-3zM23 24h1v1h-1zM26 24h1v1h-1zM35 24h2v1h-2zM5 25h3v1h-3zM12 25h1v1h-1zM15 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h2v1h-2zM7 26h4v1h-4zM14 26h1v1h-1zM19 26h1v1h-1zM24 26h3v1h-3zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h1v1h-1zM8 27h2v1h-2zM16 27h1v1h-1zM18 27h1v1h-1zM20 27h2v1h-2zM25 27h3v1h-3zM29 27h2v1h-2zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h3v1h-3zM14 28h2v1h-2zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h1v1h-1zM16 29h1v1h-1zM18 29h1v1h-1zM22 29h2v1h-2zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h2v1h-2zM19 30h2v1h-2zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM15 31h2v1h-2zM18 31h1v1h-1zM21 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM20 32h2v1h-2zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM15 33h1v1h-1zM18 33h3v1h-3zM22 33h4v1h-4zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h1v1h-1zM18 34h2v1h-2zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM15 35h1v1h-1zM19 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h4v1h-4zM19 36h1v1h-1zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-4" tabindex="-1" data-n="4" data-roman="IV" aria-labelledby="title-4">
+ <div class="caption">
+  <a class="anchor" href="#paper-4" aria-label="Permanent link to Paper IV"><span>04</span> Paper IV</a>
+  <span class="version">R01 &nbsp;·&nbsp; 8 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/04_Paper_IV_Hologram.png" aria-label="Enlarge poster for Paper IV">
+   <img src="posters/04_Paper_IV_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper IV. Descent tests.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Descent tests</p>
+   <h2 id="title-4"><a href="pdf/04_Paper_IV_R01.pdf">Isogeny Descent and Cyclotomic Projections for 42 Rank-Two Elliptic Curves</a></h2>
+   <p class="insight">A conditional vanishing criterion applies in 148 of 150 selected curve–prime pairs.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25304019" aria-label="Zenodo DOI for Paper IV, 10.5281/zenodo.25304019">10.5281/zenodo.25304019 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper IV">
+  <a class="primary" href="pdf/04_Paper_IV_R01.pdf" download aria-label="Download PDF for Paper IV">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/04_Paper_IV_Hologram.png" download aria-label="Download PNG poster for Paper IV">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper IV">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/04_Paper_IV_R01.pdf" aria-label="View Paper IV PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>33f93402ec9de045b1c5ee8d29ee99b3<wbr>297505b6597a7564e20f1508520aa14f</code>
+  <p><strong>PNG</strong> SHA-256</p><code>c081435749085932b8f24682979ab18e<wbr>8d2cd673924e1a16c9f01ce9392a6956</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM17 4h1v1h-1zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h3v1h-3zM17 5h1v1h-1zM19 5h3v1h-3zM23 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h3v1h-3zM20 6h1v1h-1zM23 6h2v1h-2zM26 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h3v1h-3zM21 7h1v1h-1zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM20 8h2v1h-2zM27 8h2v1h-2zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM27 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h2v1h-2zM20 11h2v1h-2zM24 11h2v1h-2zM27 11h2v1h-2zM5 12h2v1h-2zM8 12h1v1h-1zM10 12h2v1h-2zM14 12h1v1h-1zM16 12h4v1h-4zM21 12h3v1h-3zM25 12h1v1h-1zM28 12h1v1h-1zM30 12h1v1h-1zM32 12h5v1h-5zM4 13h3v1h-3zM8 13h2v1h-2zM11 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM9 14h2v1h-2zM12 14h1v1h-1zM16 14h2v1h-2zM21 14h1v1h-1zM26 14h1v1h-1zM28 14h2v1h-2zM31 14h1v1h-1zM34 14h3v1h-3zM5 15h1v1h-1zM9 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM23 15h4v1h-4zM28 15h3v1h-3zM32 15h1v1h-1zM35 15h2v1h-2zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM15 16h2v1h-2zM18 16h2v1h-2zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM6 17h3v1h-3zM11 17h4v1h-4zM18 17h4v1h-4zM23 17h1v1h-1zM25 17h2v1h-2zM30 17h2v1h-2zM36 17h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM13 18h4v1h-4zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM28 18h2v1h-2zM31 18h1v1h-1zM33 18h4v1h-4zM6 19h3v1h-3zM12 19h2v1h-2zM15 19h5v1h-5zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h3v1h-3zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM25 20h2v1h-2zM28 20h3v1h-3zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h3v1h-3zM20 21h2v1h-2zM29 21h3v1h-3zM36 21h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM17 22h2v1h-2zM21 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM5 23h5v1h-5zM12 23h3v1h-3zM17 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM24 23h4v1h-4zM29 23h4v1h-4zM36 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h6v1h-6zM18 24h2v1h-2zM21 24h1v1h-1zM23 24h2v1h-2zM26 24h2v1h-2zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM15 25h2v1h-2zM18 25h1v1h-1zM20 25h2v1h-2zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h1v1h-1zM7 26h1v1h-1zM9 26h2v1h-2zM12 26h1v1h-1zM16 26h2v1h-2zM19 26h1v1h-1zM23 26h3v1h-3zM29 26h2v1h-2zM32 26h1v1h-1zM35 26h2v1h-2zM5 27h1v1h-1zM8 27h1v1h-1zM11 27h2v1h-2zM20 27h1v1h-1zM24 27h3v1h-3zM29 27h1v1h-1zM36 27h1v1h-1zM4 28h1v1h-1zM9 28h3v1h-3zM14 28h2v1h-2zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h3v1h-3zM20 29h1v1h-1zM22 29h1v1h-1zM26 29h3v1h-3zM32 29h2v1h-2zM35 29h2v1h-2zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h1v1h-1zM18 30h3v1h-3zM22 30h1v1h-1zM24 30h2v1h-2zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM36 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h3v1h-3zM18 31h1v1h-1zM22 31h2v1h-2zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM16 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM28 32h6v1h-6zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM13 33h2v1h-2zM19 33h1v1h-1zM21 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM32 33h1v1h-1zM34 33h3v1h-3zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h2v1h-2zM18 34h3v1h-3zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h3v1h-3zM16 35h2v1h-2zM20 35h1v1h-1zM23 35h1v1h-1zM25 35h2v1h-2zM28 35h1v1h-1zM32 35h1v1h-1zM35 35h1v1h-1zM4 36h7v1h-7zM14 36h5v1h-5zM22 36h1v1h-1zM25 36h2v1h-2zM28 36h3v1h-3zM32 36h1v1h-1zM35 36h2v1h-2z"/></svg></template>
+</article><article id="paper-5" tabindex="-1" data-n="5" data-roman="V" aria-labelledby="title-5">
+ <div class="caption">
+  <a class="anchor" href="#paper-5" aria-label="Permanent link to Paper V"><span>05</span> Paper V</a>
+  <span class="version">R01 &nbsp;·&nbsp; 7 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/05_Paper_V_Hologram.png" aria-label="Enlarge poster for Paper V">
+   <img src="posters/05_Paper_V_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper V. Graph circulation.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Graph circulation</p>
+   <h2 id="title-5"><a href="pdf/05_Paper_V_R01.pdf">Weighted Hodge Decomposition on Rational Isogeny Graphs of Rank-Two Elliptic Curves</a></h2>
+   <p class="insight">Of 544 independent cycles, 398 showed circulation under one rule and 338 after aggregation.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25304319" aria-label="Zenodo DOI for Paper V, 10.5281/zenodo.25304319">10.5281/zenodo.25304319 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper V">
+  <a class="primary" href="pdf/05_Paper_V_R01.pdf" download aria-label="Download PDF for Paper V">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/05_Paper_V_Hologram.png" download aria-label="Download PNG poster for Paper V">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper V">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/05_Paper_V_R01.pdf" aria-label="View Paper V PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>8ed8c2a9033bc64716152b3dac39544f<wbr>1831bbcb49816b8a73c18316ec74f7e3</code>
+  <p><strong>PNG</strong> SHA-256</p><code>54bbed4b904c06e41a2785b986b9e72b<wbr>9e2214876c8a20d4276790b98761db69</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h3v1h-3zM18 4h3v1h-3zM23 4h1v1h-1zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h2v1h-2zM19 5h2v1h-2zM22 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM15 6h3v1h-3zM19 6h1v1h-1zM23 6h1v1h-1zM25 6h3v1h-3zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h2v1h-2zM16 7h1v1h-1zM22 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM15 8h5v1h-5zM21 8h1v1h-1zM24 8h5v1h-5zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h2v1h-2zM20 9h1v1h-1zM22 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h1v1h-1zM15 11h3v1h-3zM20 11h1v1h-1zM22 11h4v1h-4zM5 12h7v1h-7zM13 12h1v1h-1zM15 12h3v1h-3zM19 12h6v1h-6zM26 12h1v1h-1zM28 12h1v1h-1zM31 12h2v1h-2zM36 12h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM7 14h2v1h-2zM10 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM19 14h3v1h-3zM24 14h2v1h-2zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM4 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h3v1h-3zM17 15h1v1h-1zM21 15h2v1h-2zM24 15h4v1h-4zM30 15h1v1h-1zM32 15h3v1h-3zM36 15h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM10 16h2v1h-2zM15 16h1v1h-1zM17 16h2v1h-2zM24 16h1v1h-1zM27 16h1v1h-1zM31 16h3v1h-3zM36 16h1v1h-1zM4 17h2v1h-2zM8 17h1v1h-1zM13 17h1v1h-1zM16 17h2v1h-2zM19 17h1v1h-1zM22 17h1v1h-1zM25 17h7v1h-7zM33 17h4v1h-4zM6 18h3v1h-3zM10 18h1v1h-1zM15 18h2v1h-2zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM28 18h3v1h-3zM32 18h4v1h-4zM4 19h2v1h-2zM8 19h2v1h-2zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h3v1h-3zM22 19h1v1h-1zM25 19h2v1h-2zM28 19h3v1h-3zM32 19h3v1h-3zM5 20h2v1h-2zM8 20h1v1h-1zM10 20h1v1h-1zM13 20h4v1h-4zM22 20h1v1h-1zM24 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM5 21h1v1h-1zM9 21h1v1h-1zM11 21h2v1h-2zM14 21h2v1h-2zM18 21h1v1h-1zM20 21h4v1h-4zM27 21h2v1h-2zM30 21h2v1h-2zM33 21h4v1h-4zM4 22h1v1h-1zM6 22h5v1h-5zM14 22h1v1h-1zM18 22h3v1h-3zM25 22h1v1h-1zM31 22h2v1h-2zM34 22h2v1h-2zM5 23h5v1h-5zM11 23h9v1h-9zM21 23h1v1h-1zM23 23h4v1h-4zM28 23h1v1h-1zM30 23h7v1h-7zM4 24h2v1h-2zM10 24h2v1h-2zM13 24h1v1h-1zM15 24h1v1h-1zM20 24h4v1h-4zM25 24h1v1h-1zM27 24h1v1h-1zM31 24h3v1h-3zM35 24h2v1h-2zM4 25h2v1h-2zM7 25h1v1h-1zM9 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM16 25h2v1h-2zM19 25h1v1h-1zM24 25h1v1h-1zM27 25h4v1h-4zM33 25h1v1h-1zM36 25h1v1h-1zM4 26h1v1h-1zM8 26h3v1h-3zM13 26h3v1h-3zM17 26h4v1h-4zM23 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM35 26h1v1h-1zM4 27h1v1h-1zM7 27h3v1h-3zM12 27h1v1h-1zM16 27h2v1h-2zM19 27h10v1h-10zM33 27h4v1h-4zM4 28h1v1h-1zM7 28h4v1h-4zM12 28h2v1h-2zM15 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM28 28h5v1h-5zM35 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM17 29h2v1h-2zM20 29h1v1h-1zM23 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h1v1h-1zM14 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM27 31h2v1h-2zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM17 32h3v1h-3zM22 32h1v1h-1zM24 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM17 33h1v1h-1zM20 33h1v1h-1zM25 33h1v1h-1zM27 33h1v1h-1zM29 33h1v1h-1zM32 33h2v1h-2zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h2v1h-2zM19 34h1v1h-1zM22 34h1v1h-1zM24 34h2v1h-2zM27 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h5v1h-5zM19 35h1v1h-1zM21 35h2v1h-2zM25 35h3v1h-3zM29 35h1v1h-1zM32 35h3v1h-3zM4 36h7v1h-7zM13 36h1v1h-1zM16 36h2v1h-2zM19 36h2v1h-2zM22 36h1v1h-1zM24 36h1v1h-1zM28 36h2v1h-2zM31 36h1v1h-1zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-6" tabindex="-1" data-n="6" data-roman="VI" aria-labelledby="title-6">
+ <div class="caption">
+  <a class="anchor" href="#paper-6" aria-label="Permanent link to Paper VI"><span>06</span> Paper VI</a>
+  <span class="version">R01-A1 &nbsp;·&nbsp; 6 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/06_Paper_VI_Hologram.png" aria-label="Enlarge poster for Paper VI">
+   <img src="posters/06_Paper_VI_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper VI. Anchored bases.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Anchored bases</p>
+   <h2 id="title-6"><a href="pdf/06_Paper_VI_R01-A1.pdf">Anchored Mordell–Weil lattices on rational isogeny graphs</a></h2>
+   <p class="insight">In class 485826t, a central basis leaves eight choices. Certifying the three leaves fixes the center.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25454024" aria-label="Zenodo DOI for Paper VI, 10.5281/zenodo.25454024">10.5281/zenodo.25454024 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper VI">
+  <a class="primary" href="pdf/06_Paper_VI_R01-A1.pdf" download aria-label="Download PDF for Paper VI">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/06_Paper_VI_Hologram.png" download aria-label="Download PNG poster for Paper VI">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper VI">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/06_Paper_VI_R01_A1.pdf" aria-label="View Paper VI PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>ecd222a17314aaa2a64e21f7ccf56d5a<wbr>65170de9c47f94505905569468558892</code>
+  <p><strong>PNG</strong> SHA-256</p><code>412c6f023daf71dc6b4812aa2280ed75<wbr>e4be8bccc839ba410cc6d95e2c3b095c</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h3v1h-3zM17 4h4v1h-4zM23 4h1v1h-1zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h6v1h-6zM22 5h1v1h-1zM25 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM15 6h5v1h-5zM23 6h1v1h-1zM25 6h1v1h-1zM27 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h8v1h-8zM21 8h1v1h-1zM24 8h5v1h-5zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM16 9h1v1h-1zM19 9h1v1h-1zM22 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM22 11h4v1h-4zM5 12h7v1h-7zM13 12h1v1h-1zM16 12h2v1h-2zM20 12h5v1h-5zM26 12h1v1h-1zM28 12h1v1h-1zM31 12h2v1h-2zM36 12h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM16 13h2v1h-2zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM16 14h6v1h-6zM24 14h1v1h-1zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM5 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h3v1h-3zM17 15h1v1h-1zM21 15h2v1h-2zM24 15h2v1h-2zM27 15h1v1h-1zM30 15h1v1h-1zM32 15h3v1h-3zM36 15h1v1h-1zM5 16h1v1h-1zM7 16h2v1h-2zM10 16h2v1h-2zM13 16h4v1h-4zM24 16h1v1h-1zM27 16h1v1h-1zM31 16h3v1h-3zM36 16h1v1h-1zM4 17h2v1h-2zM8 17h2v1h-2zM11 17h3v1h-3zM17 17h2v1h-2zM22 17h1v1h-1zM25 17h7v1h-7zM33 17h4v1h-4zM7 18h2v1h-2zM10 18h1v1h-1zM12 18h1v1h-1zM15 18h2v1h-2zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h2v1h-2zM32 18h4v1h-4zM4 19h2v1h-2zM8 19h2v1h-2zM12 19h2v1h-2zM16 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM25 19h2v1h-2zM29 19h2v1h-2zM32 19h3v1h-3zM5 20h2v1h-2zM8 20h1v1h-1zM10 20h2v1h-2zM13 20h2v1h-2zM16 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM4 21h2v1h-2zM8 21h2v1h-2zM11 21h5v1h-5zM17 21h2v1h-2zM20 21h1v1h-1zM22 21h2v1h-2zM25 21h1v1h-1zM27 21h2v1h-2zM30 21h2v1h-2zM33 21h4v1h-4zM5 22h6v1h-6zM13 22h2v1h-2zM18 22h4v1h-4zM25 22h2v1h-2zM31 22h2v1h-2zM34 22h2v1h-2zM5 23h4v1h-4zM11 23h6v1h-6zM19 23h1v1h-1zM22 23h4v1h-4zM28 23h1v1h-1zM30 23h7v1h-7zM7 24h2v1h-2zM10 24h4v1h-4zM15 24h3v1h-3zM20 24h4v1h-4zM25 24h1v1h-1zM27 24h1v1h-1zM31 24h3v1h-3zM35 24h2v1h-2zM4 25h2v1h-2zM7 25h1v1h-1zM9 25h1v1h-1zM16 25h2v1h-2zM19 25h2v1h-2zM24 25h1v1h-1zM27 25h4v1h-4zM33 25h1v1h-1zM36 25h1v1h-1zM4 26h1v1h-1zM8 26h4v1h-4zM13 26h7v1h-7zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM35 26h1v1h-1zM4 27h1v1h-1zM6 27h1v1h-1zM8 27h2v1h-2zM11 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM20 27h7v1h-7zM33 27h4v1h-4zM4 28h1v1h-1zM6 28h5v1h-5zM12 28h2v1h-2zM15 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM28 28h5v1h-5zM35 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM18 29h1v1h-1zM20 29h1v1h-1zM23 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h1v1h-1zM18 30h1v1h-1zM21 30h2v1h-2zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM17 31h1v1h-1zM21 31h2v1h-2zM27 31h2v1h-2zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h3v1h-3zM17 32h1v1h-1zM19 32h2v1h-2zM24 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM16 33h3v1h-3zM20 33h1v1h-1zM25 33h1v1h-1zM27 33h1v1h-1zM29 33h1v1h-1zM32 33h2v1h-2zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h2v1h-2zM16 34h1v1h-1zM19 34h1v1h-1zM22 34h1v1h-1zM24 34h2v1h-2zM27 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h5v1h-5zM19 35h1v1h-1zM21 35h2v1h-2zM25 35h3v1h-3zM29 35h1v1h-1zM32 35h3v1h-3zM4 36h7v1h-7zM13 36h1v1h-1zM16 36h2v1h-2zM20 36h1v1h-1zM22 36h1v1h-1zM24 36h1v1h-1zM28 36h2v1h-2zM31 36h1v1h-1zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-7" tabindex="-1" data-n="7" data-roman="VII" aria-labelledby="title-7">
+ <div class="caption">
+  <a class="anchor" href="#paper-7" aria-label="Permanent link to Paper VII"><span>07</span> Paper VII</a>
+  <span class="version">R03-A2 &nbsp;·&nbsp; 15 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/07_Paper_VII_Hologram.png" aria-label="Enlarge poster for Paper VII">
+   <img src="posters/07_Paper_VII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper VII. Cubic twists.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Cubic twists</p>
+   <h2 id="title-7"><a href="pdf/07_Paper_VII_R03-A2.pdf">Index-three saturation on the Stewart–Top cubic twists</a></h2>
+   <p class="insight">An index-three correction divides the Gram determinant by nine.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25454484" aria-label="Zenodo DOI for Paper VII, 10.5281/zenodo.25454484">10.5281/zenodo.25454484 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper VII">
+  <a class="primary" href="pdf/07_Paper_VII_R03-A2.pdf" download aria-label="Download PDF for Paper VII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/07_Paper_VII_Hologram.png" download aria-label="Download PNG poster for Paper VII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper VII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/07_Paper_VII_R03_A2.pdf" aria-label="View Paper VII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>5fd1c668279d8c311c1e4f4951986a44<wbr>fd3ff1407aa7ee54c315dea79d681935</code>
+  <p><strong>PNG</strong> SHA-256</p><code>c2f6ce5e17dca920dec61a640d349496<wbr>76fe3307d45396bfda4d0c56ec3b3203</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM17 5h1v1h-1zM20 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM14 6h1v1h-1zM16 6h2v1h-2zM19 6h3v1h-3zM24 6h3v1h-3zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM17 7h4v1h-4zM25 7h1v1h-1zM27 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h3v1h-3zM18 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM25 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM16 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM15 11h3v1h-3zM20 11h1v1h-1zM23 11h2v1h-2zM28 11h1v1h-1zM5 12h2v1h-2zM10 12h1v1h-1zM13 12h4v1h-4zM18 12h1v1h-1zM22 12h1v1h-1zM27 12h2v1h-2zM30 12h2v1h-2zM33 12h1v1h-1zM6 13h3v1h-3zM13 13h1v1h-1zM21 13h3v1h-3zM25 13h1v1h-1zM27 13h2v1h-2zM30 13h1v1h-1zM33 13h1v1h-1zM36 13h1v1h-1zM4 14h5v1h-5zM10 14h3v1h-3zM15 14h3v1h-3zM19 14h1v1h-1zM23 14h1v1h-1zM25 14h4v1h-4zM33 14h2v1h-2zM36 14h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h2v1h-2zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h2v1h-2zM30 15h4v1h-4zM36 15h1v1h-1zM4 16h5v1h-5zM10 16h1v1h-1zM16 16h1v1h-1zM20 16h2v1h-2zM23 16h1v1h-1zM26 16h1v1h-1zM29 16h3v1h-3zM35 16h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h5v1h-5zM26 17h2v1h-2zM29 17h2v1h-2zM33 17h1v1h-1zM35 17h2v1h-2zM5 18h3v1h-3zM9 18h3v1h-3zM14 18h2v1h-2zM17 18h2v1h-2zM20 18h4v1h-4zM27 18h1v1h-1zM34 18h1v1h-1zM36 18h1v1h-1zM5 19h2v1h-2zM8 19h2v1h-2zM11 19h1v1h-1zM16 19h1v1h-1zM18 19h2v1h-2zM26 19h1v1h-1zM28 19h6v1h-6zM6 20h1v1h-1zM9 20h2v1h-2zM12 20h2v1h-2zM16 20h3v1h-3zM20 20h4v1h-4zM26 20h3v1h-3zM30 20h2v1h-2zM33 20h1v1h-1zM35 20h1v1h-1zM4 21h2v1h-2zM7 21h3v1h-3zM11 21h2v1h-2zM14 21h7v1h-7zM23 21h1v1h-1zM27 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM35 21h2v1h-2zM4 22h2v1h-2zM7 22h7v1h-7zM15 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM23 22h3v1h-3zM27 22h1v1h-1zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM4 23h3v1h-3zM8 23h1v1h-1zM11 23h2v1h-2zM14 23h2v1h-2zM17 23h1v1h-1zM23 23h2v1h-2zM30 23h1v1h-1zM32 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h2v1h-2zM12 24h1v1h-1zM17 24h2v1h-2zM20 24h2v1h-2zM24 24h3v1h-3zM29 24h3v1h-3zM5 25h2v1h-2zM9 25h1v1h-1zM12 25h4v1h-4zM17 25h1v1h-1zM19 25h2v1h-2zM22 25h1v1h-1zM24 25h2v1h-2zM27 25h1v1h-1zM29 25h3v1h-3zM33 25h2v1h-2zM36 25h1v1h-1zM4 26h2v1h-2zM10 26h2v1h-2zM13 26h1v1h-1zM16 26h1v1h-1zM20 26h2v1h-2zM24 26h1v1h-1zM27 26h2v1h-2zM30 26h4v1h-4zM36 26h1v1h-1zM8 27h2v1h-2zM13 27h1v1h-1zM16 27h2v1h-2zM19 27h3v1h-3zM23 27h2v1h-2zM26 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM33 27h1v1h-1zM35 27h2v1h-2zM4 28h4v1h-4zM10 28h2v1h-2zM13 28h2v1h-2zM17 28h4v1h-4zM24 28h1v1h-1zM26 28h8v1h-8zM36 28h1v1h-1zM12 29h5v1h-5zM18 29h3v1h-3zM22 29h2v1h-2zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM15 30h2v1h-2zM20 30h2v1h-2zM23 30h2v1h-2zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h5v1h-5zM4 31h1v1h-1zM10 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM25 31h1v1h-1zM27 31h2v1h-2zM32 31h2v1h-2zM35 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h1v1h-1zM15 32h2v1h-2zM19 32h5v1h-5zM25 32h1v1h-1zM27 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM17 33h1v1h-1zM19 33h2v1h-2zM27 33h3v1h-3zM31 33h4v1h-4zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h3v1h-3zM16 34h8v1h-8zM25 34h2v1h-2zM29 34h1v1h-1zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM21 35h1v1h-1zM26 35h4v1h-4zM31 35h3v1h-3zM4 36h7v1h-7zM13 36h2v1h-2zM16 36h1v1h-1zM18 36h1v1h-1zM21 36h3v1h-3zM26 36h3v1h-3zM30 36h4v1h-4zM36 36h1v1h-1z"/></svg></template>
+</article><article id="paper-8" tabindex="-1" data-n="8" data-roman="VIII" aria-labelledby="title-8">
+ <div class="caption">
+  <a class="anchor" href="#paper-8" aria-label="Permanent link to Paper VIII"><span>08</span> Paper VIII</a>
+  <span class="version">R01 &nbsp;·&nbsp; 6 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/08_Paper_VIII_Hologram.png" aria-label="Enlarge poster for Paper VIII">
+   <img src="posters/08_Paper_VIII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper VIII. Saturation bounds.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Saturation bounds</p>
+   <h2 id="title-8"><a href="pdf/08_Paper_VIII_R01.pdf">Saturation Bounds and Primary Descent on Anchored Isogeny Graphs</a></h2>
+   <p class="insight">In class 485826t, fixing every basis index can still leave odd-primary orders unresolved.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25454244" aria-label="Zenodo DOI for Paper VIII, 10.5281/zenodo.25454244">10.5281/zenodo.25454244 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper VIII">
+  <a class="primary" href="pdf/08_Paper_VIII_R01.pdf" download aria-label="Download PDF for Paper VIII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/08_Paper_VIII_Hologram.png" download aria-label="Download PNG poster for Paper VIII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper VIII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/08_Paper_VIII_R01.pdf" aria-label="View Paper VIII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>9bb9cecd4ffa432ad9ffa98b9a84d598<wbr>dccb4ba385278affc9a81788434e0bfd</code>
+  <p><strong>PNG</strong> SHA-256</p><code>65567687ff3ec84ebd56f8c97aef1807<wbr>4f0603e7f47e8b6740b6885808109f7f</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM13 4h2v1h-2zM20 4h1v1h-1zM24 4h1v1h-1zM26 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h4v1h-4zM20 5h1v1h-1zM22 5h4v1h-4zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM17 6h1v1h-1zM19 6h5v1h-5zM25 6h2v1h-2zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h3v1h-3zM18 7h1v1h-1zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM20 8h2v1h-2zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM15 9h1v1h-1zM17 9h3v1h-3zM22 9h1v1h-1zM24 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h2v1h-2zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h6v1h-6zM5 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM20 12h3v1h-3zM25 12h2v1h-2zM28 12h2v1h-2zM31 12h2v1h-2zM34 12h1v1h-1zM4 13h2v1h-2zM7 13h1v1h-1zM11 13h3v1h-3zM16 13h1v1h-1zM18 13h1v1h-1zM21 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM33 13h3v1h-3zM7 14h1v1h-1zM10 14h1v1h-1zM15 14h1v1h-1zM17 14h3v1h-3zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h1v1h-1zM29 14h2v1h-2zM33 14h1v1h-1zM35 14h1v1h-1zM5 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM16 15h1v1h-1zM20 15h1v1h-1zM24 15h3v1h-3zM28 15h1v1h-1zM30 15h1v1h-1zM36 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM12 16h2v1h-2zM15 16h3v1h-3zM19 16h2v1h-2zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM29 16h2v1h-2zM32 16h2v1h-2zM35 16h1v1h-1zM4 17h3v1h-3zM8 17h2v1h-2zM11 17h2v1h-2zM14 17h3v1h-3zM19 17h2v1h-2zM22 17h3v1h-3zM26 17h3v1h-3zM33 17h2v1h-2zM4 18h1v1h-1zM7 18h1v1h-1zM9 18h2v1h-2zM14 18h1v1h-1zM16 18h1v1h-1zM20 18h2v1h-2zM24 18h1v1h-1zM27 18h4v1h-4zM35 18h1v1h-1zM5 19h3v1h-3zM11 19h1v1h-1zM13 19h2v1h-2zM18 19h2v1h-2zM21 19h1v1h-1zM25 19h1v1h-1zM27 19h4v1h-4zM7 20h2v1h-2zM10 20h3v1h-3zM14 20h1v1h-1zM16 20h4v1h-4zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h2v1h-2zM9 21h1v1h-1zM13 21h3v1h-3zM17 21h1v1h-1zM19 21h2v1h-2zM22 21h1v1h-1zM24 21h1v1h-1zM27 21h3v1h-3zM33 21h2v1h-2zM5 22h6v1h-6zM15 22h2v1h-2zM18 22h2v1h-2zM25 22h1v1h-1zM27 22h2v1h-2zM31 22h1v1h-1zM33 22h1v1h-1zM35 22h1v1h-1zM6 23h2v1h-2zM9 23h1v1h-1zM11 23h4v1h-4zM17 23h1v1h-1zM19 23h9v1h-9zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h3v1h-3zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM15 24h3v1h-3zM19 24h1v1h-1zM21 24h2v1h-2zM24 24h1v1h-1zM27 24h1v1h-1zM29 24h2v1h-2zM32 24h2v1h-2zM4 25h1v1h-1zM6 25h2v1h-2zM11 25h1v1h-1zM13 25h4v1h-4zM18 25h2v1h-2zM23 25h1v1h-1zM25 25h1v1h-1zM27 25h2v1h-2zM31 25h1v1h-1zM33 25h1v1h-1zM35 25h1v1h-1zM7 26h1v1h-1zM10 26h2v1h-2zM13 26h1v1h-1zM16 26h8v1h-8zM27 26h1v1h-1zM29 26h1v1h-1zM31 26h5v1h-5zM6 27h2v1h-2zM12 27h1v1h-1zM14 27h2v1h-2zM17 27h1v1h-1zM19 27h2v1h-2zM23 27h3v1h-3zM27 27h2v1h-2zM32 27h1v1h-1zM35 27h2v1h-2zM4 28h3v1h-3zM8 28h3v1h-3zM17 28h3v1h-3zM21 28h1v1h-1zM24 28h2v1h-2zM28 28h5v1h-5zM36 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM19 29h2v1h-2zM24 29h3v1h-3zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h2v1h-2zM4 30h7v1h-7zM13 30h3v1h-3zM18 30h1v1h-1zM20 30h1v1h-1zM22 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h2v1h-2zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h4v1h-4zM18 31h1v1h-1zM20 31h2v1h-2zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM35 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM20 32h1v1h-1zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h3v1h-3zM20 33h1v1h-1zM22 33h3v1h-3zM27 33h1v1h-1zM30 33h4v1h-4zM35 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h2v1h-2zM20 34h2v1h-2zM24 34h3v1h-3zM28 34h1v1h-1zM30 34h3v1h-3zM34 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM15 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM15 36h2v1h-2zM18 36h3v1h-3zM22 36h2v1h-2zM25 36h1v1h-1zM28 36h1v1h-1zM30 36h1v1h-1zM36 36h1v1h-1z"/></svg></template>
+</article><article id="paper-9" tabindex="-1" data-n="9" data-roman="IX" aria-labelledby="title-9">
+ <div class="caption">
+  <a class="anchor" href="#paper-9" aria-label="Permanent link to Paper IX"><span>09</span> Paper IX</a>
+  <span class="version">R01-A1 &nbsp;·&nbsp; 7 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/09_Paper_IX_Hologram.png" aria-label="Enlarge poster for Paper IX">
+   <img src="posters/09_Paper_IX_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper IX. Root numbers.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Root numbers</p>
+   <h2 id="title-9"><a href="pdf/09_Paper_IX_R01-A1.pdf">Root numbers on the Stewart–Top progression and a rank criterion at t = 2</a></h2>
+   <p class="insight">Two consecutive parameters in the selected progression give opposite global root numbers.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25455053" aria-label="Zenodo DOI for Paper IX, 10.5281/zenodo.25455053">10.5281/zenodo.25455053 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper IX">
+  <a class="primary" href="pdf/09_Paper_IX_R01-A1.pdf" download aria-label="Download PDF for Paper IX">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/09_Paper_IX_Hologram.png" download aria-label="Download PNG poster for Paper IX">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper IX">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/09_Paper_IX_R01_A1.pdf" aria-label="View Paper IX PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>d8567b867f53268b7a429bad2a1f9a9e<wbr>2ee95a0eb886c2dd5c749c41f4162167</code>
+  <p><strong>PNG</strong> SHA-256</p><code>4128645a2c1c8fee68081536ed3cbd54<wbr>75f1395fd073fd82b6a42b14608ee663</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM14 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM24 4h1v1h-1zM26 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM15 5h2v1h-2zM20 5h1v1h-1zM22 5h3v1h-3zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM19 6h5v1h-5zM25 6h2v1h-2zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h2v1h-2zM18 7h1v1h-1zM20 7h2v1h-2zM26 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM16 9h3v1h-3zM22 9h1v1h-1zM24 9h2v1h-2zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h5v1h-5zM21 11h1v1h-1zM23 11h6v1h-6zM5 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM16 12h1v1h-1zM18 12h5v1h-5zM25 12h2v1h-2zM28 12h2v1h-2zM31 12h2v1h-2zM34 12h1v1h-1zM5 13h1v1h-1zM7 13h2v1h-2zM11 13h3v1h-3zM16 13h3v1h-3zM21 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM33 13h3v1h-3zM5 14h1v1h-1zM7 14h1v1h-1zM9 14h2v1h-2zM15 14h1v1h-1zM19 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h1v1h-1zM29 14h2v1h-2zM33 14h1v1h-1zM35 14h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM14 15h1v1h-1zM16 15h2v1h-2zM20 15h1v1h-1zM24 15h2v1h-2zM28 15h1v1h-1zM30 15h1v1h-1zM36 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h3v1h-3zM12 16h4v1h-4zM17 16h1v1h-1zM19 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM29 16h2v1h-2zM32 16h2v1h-2zM35 16h1v1h-1zM4 17h2v1h-2zM7 17h2v1h-2zM11 17h1v1h-1zM15 17h1v1h-1zM22 17h3v1h-3zM26 17h3v1h-3zM33 17h2v1h-2zM4 18h1v1h-1zM9 18h4v1h-4zM14 18h3v1h-3zM19 18h3v1h-3zM24 18h1v1h-1zM27 18h4v1h-4zM35 18h1v1h-1zM5 19h1v1h-1zM13 19h4v1h-4zM18 19h1v1h-1zM21 19h1v1h-1zM25 19h1v1h-1zM27 19h4v1h-4zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h5v1h-5zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h2v1h-2zM9 21h1v1h-1zM13 21h3v1h-3zM19 21h2v1h-2zM22 21h1v1h-1zM24 21h1v1h-1zM27 21h3v1h-3zM33 21h2v1h-2zM6 22h5v1h-5zM15 22h3v1h-3zM19 22h1v1h-1zM22 22h1v1h-1zM26 22h3v1h-3zM31 22h1v1h-1zM33 22h1v1h-1zM35 22h1v1h-1zM4 23h4v1h-4zM11 23h2v1h-2zM14 23h1v1h-1zM18 23h8v1h-8zM27 23h1v1h-1zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM14 24h3v1h-3zM19 24h2v1h-2zM22 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM29 24h2v1h-2zM32 24h2v1h-2zM4 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM11 25h4v1h-4zM20 25h1v1h-1zM23 25h1v1h-1zM25 25h1v1h-1zM27 25h2v1h-2zM31 25h1v1h-1zM33 25h1v1h-1zM35 25h1v1h-1zM6 26h2v1h-2zM10 26h1v1h-1zM13 26h1v1h-1zM16 26h3v1h-3zM21 26h3v1h-3zM27 26h1v1h-1zM29 26h1v1h-1zM31 26h5v1h-5zM7 27h1v1h-1zM12 27h1v1h-1zM14 27h2v1h-2zM17 27h1v1h-1zM19 27h1v1h-1zM23 27h3v1h-3zM27 27h2v1h-2zM32 27h1v1h-1zM35 27h2v1h-2zM4 28h2v1h-2zM8 28h4v1h-4zM15 28h1v1h-1zM17 28h2v1h-2zM21 28h1v1h-1zM24 28h2v1h-2zM28 28h5v1h-5zM36 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM17 29h1v1h-1zM19 29h3v1h-3zM24 29h3v1h-3zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h2v1h-2zM4 30h7v1h-7zM15 30h1v1h-1zM17 30h2v1h-2zM20 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h2v1h-2zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h4v1h-4zM18 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM35 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h2v1h-2zM20 32h2v1h-2zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM15 33h1v1h-1zM19 33h2v1h-2zM23 33h2v1h-2zM27 33h1v1h-1zM30 33h4v1h-4zM35 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h3v1h-3zM19 34h3v1h-3zM24 34h3v1h-3zM28 34h1v1h-1zM30 34h3v1h-3zM34 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM16 35h1v1h-1zM19 35h1v1h-1zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM15 36h2v1h-2zM18 36h1v1h-1zM20 36h1v1h-1zM22 36h2v1h-2zM25 36h1v1h-1zM28 36h1v1h-1zM30 36h1v1h-1zM36 36h1v1h-1z"/></svg></template>
+</article><article id="paper-10" tabindex="-1" data-n="10" data-roman="X" aria-labelledby="title-10">
+ <div class="caption">
+  <a class="anchor" href="#paper-10" aria-label="Permanent link to Paper X"><span>10</span> Paper X</a>
+  <span class="version">R03 &nbsp;·&nbsp; 9 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/10_Paper_X_Hologram.png" aria-label="Enlarge poster for Paper X">
+   <img src="posters/10_Paper_X_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper X. The 5D atlas.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">The 5D atlas</p>
+   <h2 id="title-10"><a href="pdf/10_Paper_X_R03.pdf">The Mladenovski–Mladenski 5D Mordell–Weil Energy-Information Atlas (V0.2)</a></h2>
+   <p class="insight">The atlas extension covers 14,173 models. Of the original tuples, 3,967 needed correction.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25510928" aria-label="Zenodo DOI for Paper X, 10.5281/zenodo.25510928">10.5281/zenodo.25510928 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper X">
+  <a class="primary" href="pdf/10_Paper_X_R03.pdf" download aria-label="Download PDF for Paper X">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/10_Paper_X_Hologram.png" download aria-label="Download PNG poster for Paper X">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper X">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/10_Paper_X_R03.pdf" aria-label="View Paper X PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>9f49ca73c41133eda8eba620d423e9cb<wbr>44980bd627ea0e99e0c6053b68416cf6</code>
+  <p><strong>PNG</strong> SHA-256</p><code>dceafbe39e12604526fc0d5d5701f898<wbr>ac8ad0e017ffea92b57a17e71a57bbaf</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM13 4h1v1h-1zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM20 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM19 6h3v1h-3zM24 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM16 7h2v1h-2zM19 7h2v1h-2zM25 7h1v1h-1zM27 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM19 8h2v1h-2zM23 8h1v1h-1zM25 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM16 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM15 11h3v1h-3zM23 11h2v1h-2zM5 12h2v1h-2zM10 12h1v1h-1zM13 12h4v1h-4zM18 12h1v1h-1zM22 12h1v1h-1zM27 12h2v1h-2zM30 12h2v1h-2zM33 12h1v1h-1zM6 13h2v1h-2zM13 13h1v1h-1zM21 13h3v1h-3zM27 13h2v1h-2zM30 13h1v1h-1zM33 13h1v1h-1zM36 13h1v1h-1zM4 14h5v1h-5zM10 14h3v1h-3zM15 14h5v1h-5zM23 14h1v1h-1zM26 14h3v1h-3zM33 14h2v1h-2zM36 14h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM14 15h4v1h-4zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h2v1h-2zM30 15h4v1h-4zM36 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h3v1h-3zM20 16h2v1h-2zM23 16h1v1h-1zM26 16h1v1h-1zM29 16h3v1h-3zM35 16h1v1h-1zM6 17h1v1h-1zM8 17h2v1h-2zM11 17h2v1h-2zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h2v1h-2zM26 17h2v1h-2zM29 17h2v1h-2zM33 17h1v1h-1zM35 17h2v1h-2zM5 18h2v1h-2zM9 18h2v1h-2zM12 18h1v1h-1zM14 18h1v1h-1zM17 18h2v1h-2zM20 18h4v1h-4zM27 18h1v1h-1zM34 18h1v1h-1zM36 18h1v1h-1zM5 19h1v1h-1zM8 19h2v1h-2zM11 19h2v1h-2zM15 19h1v1h-1zM18 19h1v1h-1zM26 19h1v1h-1zM29 19h5v1h-5zM9 20h5v1h-5zM16 20h3v1h-3zM20 20h4v1h-4zM26 20h3v1h-3zM30 20h2v1h-2zM33 20h1v1h-1zM35 20h1v1h-1zM5 21h1v1h-1zM7 21h3v1h-3zM11 21h6v1h-6zM18 21h4v1h-4zM23 21h1v1h-1zM25 21h1v1h-1zM27 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM35 21h2v1h-2zM4 22h2v1h-2zM7 22h1v1h-1zM9 22h4v1h-4zM14 22h2v1h-2zM17 22h1v1h-1zM19 22h1v1h-1zM21 22h7v1h-7zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM4 23h3v1h-3zM11 23h2v1h-2zM14 23h2v1h-2zM23 23h2v1h-2zM30 23h1v1h-1zM32 23h2v1h-2zM35 23h2v1h-2zM5 24h2v1h-2zM8 24h3v1h-3zM14 24h1v1h-1zM17 24h2v1h-2zM20 24h1v1h-1zM22 24h1v1h-1zM24 24h3v1h-3zM29 24h3v1h-3zM5 25h1v1h-1zM7 25h1v1h-1zM11 25h1v1h-1zM13 25h7v1h-7zM24 25h2v1h-2zM27 25h1v1h-1zM29 25h3v1h-3zM33 25h2v1h-2zM36 25h1v1h-1zM4 26h2v1h-2zM10 26h4v1h-4zM15 26h1v1h-1zM20 26h2v1h-2zM24 26h1v1h-1zM27 26h1v1h-1zM30 26h4v1h-4zM36 26h1v1h-1zM6 27h4v1h-4zM12 27h2v1h-2zM17 27h1v1h-1zM19 27h3v1h-3zM23 27h2v1h-2zM26 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM33 27h1v1h-1zM35 27h2v1h-2zM4 28h2v1h-2zM7 28h1v1h-1zM10 28h1v1h-1zM13 28h2v1h-2zM17 28h2v1h-2zM20 28h1v1h-1zM24 28h1v1h-1zM26 28h8v1h-8zM36 28h1v1h-1zM12 29h1v1h-1zM14 29h3v1h-3zM18 29h6v1h-6zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM15 30h2v1h-2zM18 30h1v1h-1zM20 30h1v1h-1zM22 30h3v1h-3zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h5v1h-5zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h2v1h-2zM16 31h1v1h-1zM19 31h1v1h-1zM21 31h2v1h-2zM25 31h1v1h-1zM27 31h2v1h-2zM32 31h2v1h-2zM35 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM18 32h4v1h-4zM23 32h1v1h-1zM25 32h1v1h-1zM27 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM15 33h3v1h-3zM20 33h1v1h-1zM22 33h1v1h-1zM27 33h3v1h-3zM31 33h4v1h-4zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h7v1h-7zM20 34h4v1h-4zM25 34h2v1h-2zM29 34h1v1h-1zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h2v1h-2zM19 35h3v1h-3zM26 35h4v1h-4zM31 35h3v1h-3zM4 36h7v1h-7zM13 36h2v1h-2zM16 36h1v1h-1zM18 36h1v1h-1zM21 36h3v1h-3zM26 36h3v1h-3zM30 36h4v1h-4zM36 36h1v1h-1z"/></svg></template>
+</article><article id="paper-11" tabindex="-1" data-n="11" data-roman="XI" aria-labelledby="title-11">
+ <div class="caption">
+  <a class="anchor" href="#paper-11" aria-label="Permanent link to Paper XI"><span>11</span> Paper XI</a>
+  <span class="version">R01 &nbsp;·&nbsp; 6 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/11_Paper_XI_Hologram.png" aria-label="Enlarge poster for Paper XI">
+   <img src="posters/11_Paper_XI_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XI. Coset entropy.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Coset entropy</p>
+   <h2 id="title-11"><a href="pdf/11_Paper_XI_R01.pdf">Lattice volume, coset entropy and the BSD leading coefficient</a></h2>
+   <p class="insight">A local trace can reveal information while leaving the best attainable decision error unchanged.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25526364" aria-label="Zenodo DOI for Paper XI, 10.5281/zenodo.25526364">10.5281/zenodo.25526364 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XI">
+  <a class="primary" href="pdf/11_Paper_XI_R01.pdf" download aria-label="Download PDF for Paper XI">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/11_Paper_XI_Hologram.png" download aria-label="Download PNG poster for Paper XI">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XI">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/11_Paper_XI_R01.pdf" aria-label="View Paper XI PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>ea9c8648bb94740c6b480cffd67ffd1b<wbr>6494f657f7921be7e8aeeea46cd48fac</code>
+  <p><strong>PNG</strong> SHA-256</p><code>27ef6d510e81de674e5ca165a6c0ec6a<wbr>60ed4e6356d87be5b0a9247c7d05b270</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM13 4h2v1h-2zM17 4h4v1h-4zM23 4h1v1h-1zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM20 5h2v1h-2zM24 5h2v1h-2zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM15 6h1v1h-1zM17 6h2v1h-2zM20 6h1v1h-1zM22 6h1v1h-1zM27 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM17 7h1v1h-1zM22 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM17 8h3v1h-3zM22 8h1v1h-1zM26 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM16 9h2v1h-2zM19 9h2v1h-2zM25 9h2v1h-2zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM16 11h4v1h-4zM21 11h1v1h-1zM23 11h1v1h-1zM28 11h1v1h-1zM5 12h3v1h-3zM9 12h2v1h-2zM14 12h1v1h-1zM21 12h1v1h-1zM24 12h2v1h-2zM34 12h2v1h-2zM6 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM15 14h1v1h-1zM17 14h2v1h-2zM20 14h1v1h-1zM22 14h1v1h-1zM25 14h3v1h-3zM29 14h1v1h-1zM31 14h3v1h-3zM35 14h2v1h-2zM4 15h2v1h-2zM7 15h2v1h-2zM13 15h9v1h-9zM23 15h2v1h-2zM26 15h6v1h-6zM33 15h1v1h-1zM35 15h2v1h-2zM5 16h1v1h-1zM7 16h1v1h-1zM10 16h2v1h-2zM15 16h1v1h-1zM18 16h1v1h-1zM24 16h1v1h-1zM27 16h1v1h-1zM31 16h3v1h-3zM36 16h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM20 17h2v1h-2zM24 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM35 17h1v1h-1zM4 18h2v1h-2zM10 18h2v1h-2zM13 18h2v1h-2zM17 18h1v1h-1zM20 18h1v1h-1zM23 18h3v1h-3zM30 18h2v1h-2zM33 18h1v1h-1zM4 19h2v1h-2zM8 19h2v1h-2zM13 19h1v1h-1zM15 19h2v1h-2zM18 19h3v1h-3zM22 19h1v1h-1zM25 19h6v1h-6zM32 19h3v1h-3zM4 20h2v1h-2zM7 20h4v1h-4zM12 20h1v1h-1zM14 20h1v1h-1zM18 20h2v1h-2zM21 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM29 20h2v1h-2zM32 20h3v1h-3zM4 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h5v1h-5zM21 21h1v1h-1zM26 21h2v1h-2zM29 21h2v1h-2zM32 21h2v1h-2zM36 21h1v1h-1zM6 22h5v1h-5zM14 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM25 22h2v1h-2zM31 22h2v1h-2zM34 22h2v1h-2zM5 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h1v1h-1zM17 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM27 23h1v1h-1zM32 23h1v1h-1zM35 23h1v1h-1zM5 24h1v1h-1zM7 24h1v1h-1zM10 24h1v1h-1zM14 24h2v1h-2zM18 24h3v1h-3zM22 24h1v1h-1zM26 24h4v1h-4zM33 24h2v1h-2zM36 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h2v1h-2zM14 25h2v1h-2zM17 25h2v1h-2zM24 25h1v1h-1zM27 25h4v1h-4zM33 25h1v1h-1zM36 25h1v1h-1zM7 26h2v1h-2zM10 26h2v1h-2zM14 26h4v1h-4zM19 26h12v1h-12zM33 26h4v1h-4zM5 27h1v1h-1zM9 27h1v1h-1zM12 27h3v1h-3zM16 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h3v1h-3zM36 27h1v1h-1zM4 28h1v1h-1zM7 28h4v1h-4zM12 28h2v1h-2zM21 28h1v1h-1zM23 28h1v1h-1zM28 28h5v1h-5zM35 28h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h2v1h-2zM19 29h2v1h-2zM22 29h7v1h-7zM32 29h2v1h-2zM4 30h7v1h-7zM14 30h1v1h-1zM17 30h7v1h-7zM25 30h1v1h-1zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM35 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM17 31h2v1h-2zM21 31h1v1h-1zM27 31h2v1h-2zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h4v1h-4zM18 32h1v1h-1zM20 32h1v1h-1zM26 32h7v1h-7zM34 32h1v1h-1zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h1v1h-1zM15 33h1v1h-1zM18 33h2v1h-2zM22 33h2v1h-2zM26 33h3v1h-3zM31 33h1v1h-1zM33 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h2v1h-2zM22 34h1v1h-1zM24 34h2v1h-2zM27 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM16 35h1v1h-1zM18 35h3v1h-3zM24 35h1v1h-1zM26 35h1v1h-1zM28 35h5v1h-5zM36 35h1v1h-1zM4 36h7v1h-7zM14 36h1v1h-1zM19 36h1v1h-1zM23 36h4v1h-4zM32 36h1v1h-1zM34 36h1v1h-1z"/></svg></template>
+</article><article id="paper-12" tabindex="-1" data-n="12" data-roman="XII" aria-labelledby="title-12">
+ <div class="caption">
+  <a class="anchor" href="#paper-12" aria-label="Permanent link to Paper XII"><span>12</span> Paper XII</a>
+  <span class="version">R01 &nbsp;·&nbsp; 7 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/12_Paper_XII_Hologram.png" aria-label="Enlarge poster for Paper XII">
+   <img src="posters/12_Paper_XII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XII. Internal resolution.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Internal resolution</p>
+   <h2 id="title-12"><a href="pdf/12_Paper_XII_R01.pdf">Internal resolution in a 5D/6D atlas and tests of the transition at zero</a></h2>
+   <p class="insight">A one-bit limit on decision information leaves the cost of exact identification open.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25526738" aria-label="Zenodo DOI for Paper XII, 10.5281/zenodo.25526738">10.5281/zenodo.25526738 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XII">
+  <a class="primary" href="pdf/12_Paper_XII_R01.pdf" download aria-label="Download PDF for Paper XII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/12_Paper_XII_Hologram.png" download aria-label="Download PNG poster for Paper XII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/12_Paper_XII_R01.pdf" aria-label="View Paper XII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>7e5efa860993e4ce6054c76e328b16a8<wbr>c7380177a7adda8b3bc15d08c1778089</code>
+  <p><strong>PNG</strong> SHA-256</p><code>1aed4a90f6802f126455e3abf137e3d8<wbr>da9847dfb1867c42e6185b2e236c4fdd</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM14 4h1v1h-1zM18 4h3v1h-3zM23 4h1v1h-1zM25 4h3v1h-3zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h2v1h-2zM19 5h2v1h-2zM22 5h1v1h-1zM26 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h1v1h-1zM15 6h3v1h-3zM19 6h1v1h-1zM23 6h1v1h-1zM25 6h3v1h-3zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM16 7h3v1h-3zM22 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM17 8h5v1h-5zM24 8h5v1h-5zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM16 9h1v1h-1zM19 9h2v1h-2zM22 9h2v1h-2zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM13 11h1v1h-1zM15 11h3v1h-3zM22 11h4v1h-4zM27 11h1v1h-1zM5 12h7v1h-7zM13 12h1v1h-1zM15 12h3v1h-3zM19 12h6v1h-6zM26 12h1v1h-1zM28 12h1v1h-1zM31 12h2v1h-2zM36 12h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM16 13h2v1h-2zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM7 14h2v1h-2zM10 14h1v1h-1zM16 14h1v1h-1zM19 14h3v1h-3zM24 14h1v1h-1zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM5 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM18 15h1v1h-1zM21 15h2v1h-2zM24 15h4v1h-4zM30 15h1v1h-1zM32 15h3v1h-3zM36 15h1v1h-1zM4 16h2v1h-2zM7 16h1v1h-1zM9 16h3v1h-3zM14 16h5v1h-5zM20 16h1v1h-1zM24 16h1v1h-1zM27 16h1v1h-1zM31 16h3v1h-3zM36 16h1v1h-1zM4 17h6v1h-6zM11 17h1v1h-1zM13 17h3v1h-3zM17 17h4v1h-4zM22 17h1v1h-1zM25 17h7v1h-7zM33 17h4v1h-4zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM19 18h2v1h-2zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM28 18h3v1h-3zM32 18h4v1h-4zM4 19h2v1h-2zM8 19h2v1h-2zM11 19h3v1h-3zM15 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM25 19h6v1h-6zM32 19h3v1h-3zM5 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM13 20h2v1h-2zM16 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM4 21h2v1h-2zM8 21h2v1h-2zM11 21h2v1h-2zM14 21h2v1h-2zM17 21h2v1h-2zM20 21h4v1h-4zM27 21h2v1h-2zM30 21h2v1h-2zM33 21h4v1h-4zM4 22h5v1h-5zM10 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM25 22h1v1h-1zM31 22h2v1h-2zM34 22h2v1h-2zM6 23h4v1h-4zM11 23h2v1h-2zM15 23h3v1h-3zM19 23h1v1h-1zM21 23h1v1h-1zM23 23h3v1h-3zM28 23h1v1h-1zM30 23h7v1h-7zM4 24h2v1h-2zM10 24h2v1h-2zM14 24h2v1h-2zM17 24h1v1h-1zM20 24h4v1h-4zM25 24h1v1h-1zM27 24h1v1h-1zM31 24h3v1h-3zM35 24h2v1h-2zM4 25h2v1h-2zM7 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM27 25h4v1h-4zM33 25h1v1h-1zM36 25h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h3v1h-3zM13 26h2v1h-2zM17 26h4v1h-4zM23 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM35 26h1v1h-1zM4 27h1v1h-1zM8 27h2v1h-2zM11 27h2v1h-2zM16 27h2v1h-2zM19 27h1v1h-1zM21 27h6v1h-6zM33 27h4v1h-4zM4 28h1v1h-1zM7 28h7v1h-7zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM28 28h5v1h-5zM35 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM17 29h2v1h-2zM20 29h2v1h-2zM23 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h1v1h-1zM18 30h1v1h-1zM22 30h1v1h-1zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h3v1h-3zM17 31h1v1h-1zM27 31h2v1h-2zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h2v1h-2zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h1v1h-1zM24 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM15 33h3v1h-3zM19 33h2v1h-2zM25 33h1v1h-1zM27 33h1v1h-1zM29 33h1v1h-1zM32 33h2v1h-2zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h2v1h-2zM15 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM24 34h2v1h-2zM27 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h3v1h-3zM20 35h3v1h-3zM25 35h3v1h-3zM29 35h1v1h-1zM32 35h3v1h-3zM4 36h7v1h-7zM13 36h1v1h-1zM16 36h2v1h-2zM20 36h1v1h-1zM22 36h1v1h-1zM24 36h1v1h-1zM28 36h2v1h-2zM31 36h1v1h-1zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-13" tabindex="-1" data-n="13" data-roman="XIII" aria-labelledby="title-13">
+ <div class="caption">
+  <a class="anchor" href="#paper-13" aria-label="Permanent link to Paper XIII"><span>13</span> Paper XIII</a>
+  <span class="version">R02 &nbsp;·&nbsp; 8 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/13_Paper_XIII_Hologram.png" aria-label="Enlarge poster for Paper XIII">
+   <img src="posters/13_Paper_XIII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XIII. Forecast geometry.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Forecast geometry</p>
+   <h2 id="title-13"><a href="pdf/13_Paper_XIII_R02.pdf">Radial rescaling and directional gain in spherical forecasts</a></h2>
+   <p class="insight">Rescaling beat the original forecast in all 55 fields and the four-anchor mean in 19.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25527465" aria-label="Zenodo DOI for Paper XIII, 10.5281/zenodo.25527465">10.5281/zenodo.25527465 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XIII">
+  <a class="primary" href="pdf/13_Paper_XIII_R02.pdf" download aria-label="Download PDF for Paper XIII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/13_Paper_XIII_Hologram.png" download aria-label="Download PNG poster for Paper XIII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XIII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/13_Paper_XIII_R02.pdf" aria-label="View Paper XIII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>5dea974ba4ca82079267e9102ed65a59<wbr>fa5daf407e6ff4c037dcb52eba8e1403</code>
+  <p><strong>PNG</strong> SHA-256</p><code>aec58b79dad17108970a2ca122279c66<wbr>6daaa26d38e71f83e52296498db8102c</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM17 4h1v1h-1zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h3v1h-3zM21 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM16 6h2v1h-2zM20 6h2v1h-2zM23 6h1v1h-1zM26 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h2v1h-2zM18 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM15 8h2v1h-2zM19 8h3v1h-3zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h6v1h-6zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM16 11h2v1h-2zM19 11h3v1h-3zM23 11h4v1h-4zM28 11h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM19 12h1v1h-1zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h3v1h-3zM8 14h1v1h-1zM10 14h5v1h-5zM16 14h1v1h-1zM18 14h1v1h-1zM20 14h2v1h-2zM23 14h1v1h-1zM25 14h2v1h-2zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM5 15h2v1h-2zM9 15h1v1h-1zM12 15h1v1h-1zM15 15h2v1h-2zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h3v1h-3zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h3v1h-3zM15 16h2v1h-2zM18 16h2v1h-2zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h2v1h-2zM9 17h1v1h-1zM13 17h2v1h-2zM16 17h2v1h-2zM19 17h3v1h-3zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM6 18h2v1h-2zM9 18h3v1h-3zM13 18h3v1h-3zM20 18h3v1h-3zM24 18h2v1h-2zM27 18h5v1h-5zM34 18h2v1h-2zM7 19h2v1h-2zM11 19h3v1h-3zM17 19h3v1h-3zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h2v1h-2zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM6 20h3v1h-3zM10 20h3v1h-3zM14 20h1v1h-1zM16 20h4v1h-4zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM14 21h4v1h-4zM20 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM9 22h2v1h-2zM12 22h3v1h-3zM21 22h1v1h-1zM24 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM6 23h2v1h-2zM9 23h1v1h-1zM11 23h2v1h-2zM17 23h1v1h-1zM19 23h2v1h-2zM23 23h3v1h-3zM27 23h1v1h-1zM30 23h2v1h-2zM35 23h2v1h-2zM8 24h5v1h-5zM16 24h2v1h-2zM19 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM26 24h1v1h-1zM35 24h2v1h-2zM5 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM12 25h1v1h-1zM16 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h2v1h-2zM8 26h3v1h-3zM14 26h1v1h-1zM24 26h3v1h-3zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h5v1h-5zM12 27h1v1h-1zM18 27h4v1h-4zM25 27h2v1h-2zM28 27h3v1h-3zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h2v1h-2zM14 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h2v1h-2zM16 29h3v1h-3zM21 29h3v1h-3zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h2v1h-2zM15 30h6v1h-6zM22 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h4v1h-4zM23 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM14 32h1v1h-1zM16 32h2v1h-2zM20 32h4v1h-4zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM15 33h1v1h-1zM19 33h2v1h-2zM23 33h3v1h-3zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h2v1h-2zM18 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM19 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h4v1h-4zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-14" tabindex="-1" data-n="14" data-roman="XIV" aria-labelledby="title-14">
+ <div class="caption">
+  <a class="anchor" href="#paper-14" aria-label="Permanent link to Paper XIV"><span>14</span> Paper XIV</a>
+  <span class="version">R02 &nbsp;·&nbsp; 9 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/14_Paper_XIV_Hologram.png" aria-label="Enlarge poster for Paper XIV">
+   <img src="posters/14_Paper_XIV_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XIV. Pair separation.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Pair separation</p>
+   <h2 id="title-14"><a href="pdf/14_Paper_XIV_R02.pdf">Pair separation, canonical heights and variational weights</a></h2>
+   <p class="insight">Across 28 fields, mean separation error fell by 34.11″ while mean position error rose by 8.50″.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25528573" aria-label="Zenodo DOI for Paper XIV, 10.5281/zenodo.25528573">10.5281/zenodo.25528573 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XIV">
+  <a class="primary" href="pdf/14_Paper_XIV_R02.pdf" download aria-label="Download PDF for Paper XIV">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/14_Paper_XIV_Hologram.png" download aria-label="Download PNG poster for Paper XIV">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XIV">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/14_Paper_XIV_R02.pdf" aria-label="View Paper XIV PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>d9c4017ce717eea1934d2e73725f9f43<wbr>362c478b56f913c524d942b7cb8d8b87</code>
+  <p><strong>PNG</strong> SHA-256</p><code>b38ab2461e6f9f228e8c244b689b5394<wbr>bd7a9921ae412d2e4c9dfb68117f4689</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM13 4h1v1h-1zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM17 5h2v1h-2zM20 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM16 6h1v1h-1zM19 6h3v1h-3zM24 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM16 7h2v1h-2zM19 7h1v1h-1zM25 7h1v1h-1zM27 7h2v1h-2zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h4v1h-4zM20 8h1v1h-1zM23 8h1v1h-1zM25 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h1v1h-1zM16 11h2v1h-2zM20 11h1v1h-1zM23 11h2v1h-2zM5 12h2v1h-2zM10 12h1v1h-1zM13 12h4v1h-4zM18 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM30 12h2v1h-2zM33 12h1v1h-1zM6 13h2v1h-2zM13 13h1v1h-1zM17 13h1v1h-1zM21 13h3v1h-3zM27 13h2v1h-2zM30 13h1v1h-1zM33 13h1v1h-1zM36 13h1v1h-1zM5 14h3v1h-3zM10 14h3v1h-3zM14 14h4v1h-4zM19 14h1v1h-1zM23 14h1v1h-1zM27 14h2v1h-2zM33 14h2v1h-2zM36 14h1v1h-1zM5 15h1v1h-1zM7 15h2v1h-2zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h2v1h-2zM18 15h2v1h-2zM21 15h1v1h-1zM24 15h1v1h-1zM26 15h3v1h-3zM30 15h4v1h-4zM36 15h1v1h-1zM5 16h3v1h-3zM10 16h1v1h-1zM12 16h1v1h-1zM20 16h2v1h-2zM23 16h1v1h-1zM26 16h1v1h-1zM29 16h3v1h-3zM35 16h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM14 17h2v1h-2zM17 17h2v1h-2zM26 17h2v1h-2zM29 17h2v1h-2zM33 17h1v1h-1zM35 17h2v1h-2zM5 18h2v1h-2zM9 18h2v1h-2zM12 18h1v1h-1zM14 18h1v1h-1zM17 18h2v1h-2zM21 18h3v1h-3zM27 18h2v1h-2zM34 18h1v1h-1zM36 18h1v1h-1zM5 19h1v1h-1zM8 19h2v1h-2zM12 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM26 19h2v1h-2zM29 19h5v1h-5zM9 20h5v1h-5zM16 20h8v1h-8zM26 20h3v1h-3zM30 20h2v1h-2zM33 20h1v1h-1zM35 20h1v1h-1zM4 21h2v1h-2zM7 21h3v1h-3zM11 21h2v1h-2zM14 21h7v1h-7zM23 21h1v1h-1zM27 21h1v1h-1zM30 21h1v1h-1zM33 21h1v1h-1zM35 21h2v1h-2zM4 22h1v1h-1zM7 22h2v1h-2zM10 22h3v1h-3zM15 22h1v1h-1zM18 22h2v1h-2zM22 22h3v1h-3zM26 22h2v1h-2zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM4 23h3v1h-3zM8 23h1v1h-1zM11 23h3v1h-3zM15 23h1v1h-1zM17 23h2v1h-2zM22 23h3v1h-3zM26 23h1v1h-1zM30 23h1v1h-1zM32 23h2v1h-2zM35 23h2v1h-2zM5 24h3v1h-3zM10 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM20 24h2v1h-2zM24 24h3v1h-3zM29 24h3v1h-3zM5 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM16 25h2v1h-2zM20 25h1v1h-1zM24 25h2v1h-2zM27 25h1v1h-1zM29 25h3v1h-3zM33 25h2v1h-2zM36 25h1v1h-1zM4 26h2v1h-2zM7 26h1v1h-1zM10 26h1v1h-1zM12 26h2v1h-2zM15 26h1v1h-1zM19 26h3v1h-3zM24 26h1v1h-1zM27 26h1v1h-1zM30 26h4v1h-4zM36 26h1v1h-1zM7 27h3v1h-3zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM23 27h2v1h-2zM26 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM33 27h1v1h-1zM35 27h2v1h-2zM4 28h2v1h-2zM7 28h1v1h-1zM10 28h1v1h-1zM13 28h2v1h-2zM17 28h4v1h-4zM24 28h1v1h-1zM26 28h8v1h-8zM36 28h1v1h-1zM12 29h12v1h-12zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM13 30h6v1h-6zM20 30h1v1h-1zM22 30h3v1h-3zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h5v1h-5zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM16 31h1v1h-1zM19 31h1v1h-1zM21 31h1v1h-1zM25 31h1v1h-1zM27 31h2v1h-2zM32 31h2v1h-2zM35 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h3v1h-3zM17 32h4v1h-4zM22 32h2v1h-2zM25 32h1v1h-1zM27 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h1v1h-1zM16 33h2v1h-2zM20 33h1v1h-1zM27 33h3v1h-3zM31 33h4v1h-4zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h3v1h-3zM17 34h3v1h-3zM21 34h3v1h-3zM25 34h2v1h-2zM29 34h1v1h-1zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h2v1h-2zM20 35h2v1h-2zM26 35h4v1h-4zM31 35h3v1h-3zM4 36h7v1h-7zM13 36h2v1h-2zM16 36h1v1h-1zM18 36h1v1h-1zM21 36h3v1h-3zM26 36h3v1h-3zM30 36h4v1h-4zM36 36h1v1h-1z"/></svg></template>
+</article><article id="paper-15" tabindex="-1" data-n="15" data-roman="XV" aria-labelledby="title-15">
+ <div class="caption">
+  <a class="anchor" href="#paper-15" aria-label="Permanent link to Paper XV"><span>15</span> Paper XV</a>
+  <span class="version">R01 &nbsp;·&nbsp; 8 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/15_Paper_XV_Hologram.png" aria-label="Enlarge poster for Paper XV">
+   <img src="posters/15_Paper_XV_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XV. Six dimensions.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Six dimensions</p>
+   <h2 id="title-15"><a href="pdf/15_Paper_XV_R01.pdf">A six-dimensional arithmetic model for elliptic curves</a></h2>
+   <p class="insight">In a five-curve example, ratios agree to 28 decimal places yet yield different limiting weights.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25532555" aria-label="Zenodo DOI for Paper XV, 10.5281/zenodo.25532555">10.5281/zenodo.25532555 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XV">
+  <a class="primary" href="pdf/15_Paper_XV_R01.pdf" download aria-label="Download PDF for Paper XV">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/15_Paper_XV_Hologram.png" download aria-label="Download PNG poster for Paper XV">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XV">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/papers/15_Paper_XV_R01.pdf" aria-label="View Paper XV PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>0e599f368fda6ac82039f2d795843c94<wbr>9b072492411cb99f909eea3e2780b58e</code>
+  <p><strong>PNG</strong> SHA-256</p><code>88b9a4eb58a71ab658432123adf08702<wbr>5d13a02e7b91992485dee30419a2fe2f</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM17 4h1v1h-1zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM17 5h3v1h-3zM21 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h2v1h-2zM23 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h1v1h-1zM18 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h1v1h-1zM17 9h2v1h-2zM24 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h4v1h-4zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM19 12h1v1h-1zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h4v1h-4zM16 14h2v1h-2zM20 14h2v1h-2zM23 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM4 15h1v1h-1zM6 15h1v1h-1zM8 15h1v1h-1zM12 15h1v1h-1zM15 15h2v1h-2zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h5v1h-5zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM13 16h3v1h-3zM18 16h3v1h-3zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h1v1h-1zM9 17h1v1h-1zM12 17h3v1h-3zM16 17h2v1h-2zM21 17h1v1h-1zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM6 18h2v1h-2zM9 18h3v1h-3zM13 18h3v1h-3zM19 18h1v1h-1zM21 18h2v1h-2zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h3v1h-3zM34 18h2v1h-2zM7 19h2v1h-2zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h6v1h-6zM23 19h1v1h-1zM25 19h2v1h-2zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM6 20h3v1h-3zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h5v1h-5zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM14 21h4v1h-4zM20 21h2v1h-2zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM9 22h2v1h-2zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM4 23h6v1h-6zM11 23h4v1h-4zM17 23h5v1h-5zM23 23h3v1h-3zM27 23h1v1h-1zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM13 24h1v1h-1zM16 24h2v1h-2zM19 24h1v1h-1zM22 24h2v1h-2zM26 24h1v1h-1zM35 24h2v1h-2zM5 25h2v1h-2zM12 25h1v1h-1zM14 25h2v1h-2zM19 25h3v1h-3zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h3v1h-3zM8 26h3v1h-3zM14 26h2v1h-2zM20 26h1v1h-1zM24 26h3v1h-3zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h2v1h-2zM8 27h2v1h-2zM18 27h1v1h-1zM21 27h1v1h-1zM25 27h2v1h-2zM28 27h3v1h-3zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h2v1h-2zM14 28h2v1h-2zM18 28h4v1h-4zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h1v1h-1zM16 29h1v1h-1zM18 29h1v1h-1zM21 29h3v1h-3zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h5v1h-5zM19 30h3v1h-3zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h3v1h-3zM18 31h1v1h-1zM21 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h1v1h-1zM20 32h1v1h-1zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h3v1h-3zM16 33h1v1h-1zM18 33h3v1h-3zM23 33h3v1h-3zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h2v1h-2zM18 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM15 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h1v1h-1zM16 36h2v1h-2zM19 36h1v1h-1zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-16" tabindex="-1" data-n="16" data-roman="XVI" aria-labelledby="title-16">
+ <div class="caption">
+  <a class="anchor" href="#paper-16" aria-label="Permanent link to Paper XVI"><span>16</span> Paper XVI</a>
+  <span class="version">R02 &nbsp;·&nbsp; 14 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/16_Paper_XVI_Hologram.png" aria-label="Enlarge poster for Paper XVI">
+   <img src="posters/16_Paper_XVI_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XVI. Selmer bounds.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Selmer bounds</p>
+   <h2 id="title-16"><a href="pdf/16_Paper_XVI_R02.pdf">Elliptic units, Selmer bounds and a rank-four test</a></h2>
+   <p class="insight">The rank-four test on 234446.a1 treats all 11 primes from 47 to 97 under stated comparisons.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25534598" aria-label="Zenodo DOI for Paper XVI, 10.5281/zenodo.25534598">10.5281/zenodo.25534598 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XVI">
+  <a class="primary" href="pdf/16_Paper_XVI_R02.pdf" download aria-label="Download PDF for Paper XVI">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/16_Paper_XVI_Hologram.png" download aria-label="Download PNG poster for Paper XVI">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XVI">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/R02/papers/BSD_XVI_R02_EN.pdf" aria-label="View Paper XVI PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>eca2165225d3714cf308e37bd75817cd<wbr>bb628b66f4eb6723b60b251a3828e89c</code>
+  <p><strong>PNG</strong> SHA-256</p><code>297b1dcab76da7fd8bee751a9aa73007<wbr>e64237838c2f7b64b9347d583da9d86a</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM17 4h1v1h-1zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM16 6h2v1h-2zM20 6h2v1h-2zM23 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h2v1h-2zM18 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM15 8h2v1h-2zM19 8h3v1h-3zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h1v1h-1zM17 9h2v1h-2zM20 9h1v1h-1zM24 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM16 11h2v1h-2zM21 11h1v1h-1zM23 11h6v1h-6zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM9 14h4v1h-4zM16 14h2v1h-2zM20 14h2v1h-2zM23 14h1v1h-1zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM5 15h2v1h-2zM8 15h2v1h-2zM12 15h1v1h-1zM15 15h2v1h-2zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h5v1h-5zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h3v1h-3zM9 16h3v1h-3zM13 16h3v1h-3zM19 16h1v1h-1zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h1v1h-1zM9 17h1v1h-1zM11 17h4v1h-4zM17 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM6 18h1v1h-1zM9 18h6v1h-6zM16 18h1v1h-1zM19 18h4v1h-4zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h3v1h-3zM34 18h2v1h-2zM7 19h2v1h-2zM13 19h1v1h-1zM15 19h1v1h-1zM17 19h2v1h-2zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h2v1h-2zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM7 20h2v1h-2zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM16 20h4v1h-4zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM13 21h4v1h-4zM20 21h2v1h-2zM24 21h1v1h-1zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM18 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM6 23h4v1h-4zM11 23h2v1h-2zM18 23h3v1h-3zM22 23h6v1h-6zM30 23h2v1h-2zM35 23h2v1h-2zM5 24h1v1h-1zM8 24h4v1h-4zM13 24h1v1h-1zM18 24h4v1h-4zM23 24h1v1h-1zM26 24h1v1h-1zM35 24h2v1h-2zM5 25h1v1h-1zM7 25h1v1h-1zM12 25h1v1h-1zM21 25h4v1h-4zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h2v1h-2zM7 26h6v1h-6zM14 26h1v1h-1zM16 26h1v1h-1zM19 26h1v1h-1zM24 26h3v1h-3zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h1v1h-1zM8 27h2v1h-2zM11 27h2v1h-2zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h1v1h-1zM25 27h2v1h-2zM28 27h3v1h-3zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h3v1h-3zM14 28h2v1h-2zM18 28h4v1h-4zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h2v1h-2zM16 29h1v1h-1zM18 29h1v1h-1zM22 29h2v1h-2zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h1v1h-1zM14 30h3v1h-3zM19 30h2v1h-2zM22 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h3v1h-3zM23 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h1v1h-1zM20 32h4v1h-4zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h2v1h-2zM15 33h2v1h-2zM18 33h1v1h-1zM22 33h4v1h-4zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h3v1h-3zM18 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM19 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h1v1h-1zM16 36h2v1h-2zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-17" tabindex="-1" data-n="17" data-roman="XVII" aria-labelledby="title-17">
+ <div class="caption">
+  <a class="anchor" href="#paper-17" aria-label="Permanent link to Paper XVII"><span>17</span> Paper XVII</a>
+  <span class="version">R02 &nbsp;·&nbsp; 7 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/17_Paper_XVII_Hologram.png" aria-label="Enlarge poster for Paper XVII">
+   <img src="posters/17_Paper_XVII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XVII. Corrected volume.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Corrected volume</p>
+   <h2 id="title-17"><a href="pdf/17_Paper_XVII_R02.pdf">Isogeny-invariant 6D saturation and the BSD leading coefficient</a></h2>
+   <p class="insight">Assuming finiteness of the Tate–Shafarevich group, the corrected volume is constant across each class.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25536015" aria-label="Zenodo DOI for Paper XVII, 10.5281/zenodo.25536015">10.5281/zenodo.25536015 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XVII">
+  <a class="primary" href="pdf/17_Paper_XVII_R02.pdf" download aria-label="Download PDF for Paper XVII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/17_Paper_XVII_Hologram.png" download aria-label="Download PNG poster for Paper XVII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XVII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/R02/papers/BSD_XVII_R02_EN.pdf" aria-label="View Paper XVII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>ed81aca0c1872a4a5d84d84d4617c4d5<wbr>c1f0867fae6f4c4029c4bdf3b6399c93</code>
+  <p><strong>PNG</strong> SHA-256</p><code>6fd3e08dc2ad8c6d8d4e7298d4d58d8f<wbr>d5d409aeb57f0ce2f579af6ffcb6c404</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM14 5h3v1h-3zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM15 6h2v1h-2zM19 6h1v1h-1zM23 6h1v1h-1zM25 6h1v1h-1zM27 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM16 7h1v1h-1zM18 7h2v1h-2zM22 7h1v1h-1zM24 7h4v1h-4zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h1v1h-1zM15 8h4v1h-4zM20 8h2v1h-2zM24 8h5v1h-5zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM16 9h1v1h-1zM20 9h1v1h-1zM22 9h2v1h-2zM25 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM17 11h1v1h-1zM20 11h1v1h-1zM22 11h3v1h-3zM27 11h1v1h-1zM5 12h1v1h-1zM10 12h4v1h-4zM15 12h3v1h-3zM19 12h6v1h-6zM26 12h1v1h-1zM28 12h2v1h-2zM35 12h2v1h-2zM7 13h1v1h-1zM12 13h3v1h-3zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h2v1h-2zM23 13h2v1h-2zM26 13h2v1h-2zM32 13h3v1h-3zM5 14h1v1h-1zM7 14h1v1h-1zM10 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM19 14h3v1h-3zM24 14h2v1h-2zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM7 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM21 15h2v1h-2zM24 15h1v1h-1zM26 15h2v1h-2zM30 15h5v1h-5zM36 15h1v1h-1zM5 16h3v1h-3zM10 16h1v1h-1zM16 16h2v1h-2zM21 16h1v1h-1zM23 16h1v1h-1zM26 16h1v1h-1zM29 16h3v1h-3zM35 16h1v1h-1zM4 17h1v1h-1zM6 17h3v1h-3zM11 17h1v1h-1zM14 17h2v1h-2zM17 17h1v1h-1zM19 17h2v1h-2zM22 17h1v1h-1zM26 17h5v1h-5zM33 17h4v1h-4zM6 18h3v1h-3zM10 18h1v1h-1zM12 18h1v1h-1zM16 18h1v1h-1zM19 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h2v1h-2zM32 18h4v1h-4zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM14 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM27 19h3v1h-3zM31 19h1v1h-1zM33 19h2v1h-2zM36 19h1v1h-1zM5 20h2v1h-2zM8 20h1v1h-1zM10 20h2v1h-2zM13 20h2v1h-2zM16 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM4 21h2v1h-2zM7 21h1v1h-1zM9 21h1v1h-1zM11 21h2v1h-2zM14 21h2v1h-2zM18 21h3v1h-3zM22 21h2v1h-2zM27 21h2v1h-2zM30 21h1v1h-1zM33 21h4v1h-4zM7 22h1v1h-1zM9 22h4v1h-4zM15 22h1v1h-1zM17 22h3v1h-3zM22 22h4v1h-4zM27 22h1v1h-1zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM4 23h3v1h-3zM9 23h1v1h-1zM11 23h2v1h-2zM14 23h3v1h-3zM23 23h2v1h-2zM26 23h1v1h-1zM28 23h1v1h-1zM30 23h1v1h-1zM32 23h5v1h-5zM8 24h4v1h-4zM13 24h1v1h-1zM15 24h3v1h-3zM20 24h2v1h-2zM23 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM31 24h3v1h-3zM35 24h2v1h-2zM4 25h1v1h-1zM7 25h3v1h-3zM13 25h2v1h-2zM17 25h1v1h-1zM22 25h1v1h-1zM25 25h5v1h-5zM31 25h3v1h-3zM4 26h1v1h-1zM8 26h3v1h-3zM13 26h3v1h-3zM17 26h3v1h-3zM23 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM35 26h1v1h-1zM4 27h1v1h-1zM8 27h2v1h-2zM11 27h3v1h-3zM16 27h2v1h-2zM21 27h4v1h-4zM26 27h1v1h-1zM31 27h1v1h-1zM33 27h4v1h-4zM4 28h4v1h-4zM10 28h1v1h-1zM13 28h2v1h-2zM17 28h4v1h-4zM24 28h1v1h-1zM26 28h8v1h-8zM36 28h1v1h-1zM12 29h1v1h-1zM14 29h2v1h-2zM18 29h3v1h-3zM23 29h1v1h-1zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h1v1h-1zM22 30h1v1h-1zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM17 31h4v1h-4zM22 31h1v1h-1zM24 31h5v1h-5zM32 31h5v1h-5zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM16 32h4v1h-4zM24 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM17 33h1v1h-1zM19 33h2v1h-2zM27 33h1v1h-1zM29 33h1v1h-1zM31 33h3v1h-3zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h2v1h-2zM16 34h3v1h-3zM21 34h3v1h-3zM25 34h2v1h-2zM29 34h1v1h-1zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM16 35h1v1h-1zM19 35h1v1h-1zM21 35h2v1h-2zM26 35h2v1h-2zM29 35h1v1h-1zM31 35h4v1h-4zM4 36h7v1h-7zM13 36h1v1h-1zM16 36h2v1h-2zM20 36h1v1h-1zM22 36h1v1h-1zM24 36h1v1h-1zM28 36h2v1h-2zM31 36h1v1h-1zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-18" tabindex="-1" data-n="18" data-roman="XVIII" aria-labelledby="title-18">
+ <div class="caption">
+  <a class="anchor" href="#paper-18" aria-label="Permanent link to Paper XVIII"><span>18</span> Paper XVIII</a>
+  <span class="version">R04 &nbsp;·&nbsp; 9 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/18_Paper_XVIII_Hologram.png" aria-label="Enlarge poster for Paper XVIII">
+   <img src="posters/18_Paper_XVIII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XVIII. Finite certificates.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Finite certificates</p>
+   <h2 id="title-18"><a href="pdf/18_Paper_XVIII_R04.pdf">Finite certificates and their limits for p-primary Tate–Shafarevich groups of rank three and four elliptic curves</a></h2>
+   <p class="insight">Of 12,676 eligible pairs, 12,628 were certified and 48 lay beyond the method’s reach.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25550150" aria-label="Zenodo DOI for Paper XVIII, 10.5281/zenodo.25550150">10.5281/zenodo.25550150 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XVIII">
+  <a class="primary" href="pdf/18_Paper_XVIII_R04.pdf" download aria-label="Download PDF for Paper XVIII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/18_Paper_XVIII_Hologram.png" download aria-label="Download PNG poster for Paper XVIII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XVIII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/NOVA-Q-EIT-Papers-I-XV/blob/f21a5d565437d0714ff14d1fccd24996c33f2476/Paper_XVIII_R04/Paper_XVIII_R04.pdf" aria-label="View Paper XVIII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>428f313da72c3bbb7ae756de1b513a79<wbr>b80fbdee691272b28149a6daebb3e3ae</code>
+  <p><strong>PNG</strong> SHA-256</p><code>292eda1eaad7fd239c8918f5ea9edbab<wbr>baba39d82484767362c1151d9e439ad6</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM15 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM24 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM15 5h2v1h-2zM20 5h1v1h-1zM22 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h5v1h-5zM19 6h1v1h-1zM23 6h1v1h-1zM25 6h3v1h-3zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h2v1h-2zM19 7h2v1h-2zM22 7h1v1h-1zM24 7h4v1h-4zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h1v1h-1zM16 8h3v1h-3zM21 8h1v1h-1zM24 8h5v1h-5zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM16 9h1v1h-1zM19 9h2v1h-2zM22 9h2v1h-2zM25 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM17 11h1v1h-1zM20 11h1v1h-1zM22 11h3v1h-3zM28 11h1v1h-1zM5 12h1v1h-1zM10 12h4v1h-4zM16 12h2v1h-2zM20 12h5v1h-5zM26 12h1v1h-1zM28 12h2v1h-2zM35 12h2v1h-2zM4 13h1v1h-1zM7 13h1v1h-1zM12 13h3v1h-3zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h2v1h-2zM23 13h2v1h-2zM26 13h2v1h-2zM32 13h3v1h-3zM7 14h4v1h-4zM13 14h2v1h-2zM16 14h1v1h-1zM19 14h3v1h-3zM24 14h3v1h-3zM28 14h3v1h-3zM32 14h1v1h-1zM34 14h2v1h-2zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM17 15h3v1h-3zM21 15h2v1h-2zM24 15h1v1h-1zM26 15h2v1h-2zM30 15h5v1h-5zM36 15h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM20 16h2v1h-2zM23 16h1v1h-1zM26 16h1v1h-1zM29 16h3v1h-3zM35 16h1v1h-1zM4 17h1v1h-1zM6 17h3v1h-3zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h2v1h-2zM19 17h2v1h-2zM22 17h1v1h-1zM26 17h5v1h-5zM33 17h4v1h-4zM7 18h2v1h-2zM10 18h3v1h-3zM16 18h1v1h-1zM19 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h2v1h-2zM32 18h4v1h-4zM4 19h2v1h-2zM9 19h1v1h-1zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM19 19h2v1h-2zM22 19h1v1h-1zM24 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM33 19h2v1h-2zM36 19h1v1h-1zM5 20h1v1h-1zM8 20h1v1h-1zM10 20h2v1h-2zM13 20h4v1h-4zM22 20h1v1h-1zM24 20h1v1h-1zM28 20h2v1h-2zM31 20h2v1h-2zM36 20h1v1h-1zM4 21h2v1h-2zM7 21h3v1h-3zM11 21h5v1h-5zM18 21h6v1h-6zM27 21h2v1h-2zM30 21h1v1h-1zM33 21h4v1h-4zM5 22h1v1h-1zM7 22h2v1h-2zM10 22h4v1h-4zM15 22h1v1h-1zM17 22h3v1h-3zM21 22h1v1h-1zM23 22h5v1h-5zM29 22h3v1h-3zM33 22h2v1h-2zM36 22h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h2v1h-2zM14 23h3v1h-3zM21 23h4v1h-4zM28 23h1v1h-1zM30 23h1v1h-1zM32 23h5v1h-5zM4 24h1v1h-1zM7 24h1v1h-1zM9 24h3v1h-3zM13 24h5v1h-5zM20 24h2v1h-2zM23 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM31 24h3v1h-3zM35 24h2v1h-2zM4 25h3v1h-3zM8 25h2v1h-2zM11 25h1v1h-1zM13 25h3v1h-3zM17 25h4v1h-4zM25 25h5v1h-5zM31 25h3v1h-3zM4 26h1v1h-1zM7 26h5v1h-5zM13 26h7v1h-7zM23 26h1v1h-1zM26 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM35 26h1v1h-1zM4 27h1v1h-1zM6 27h1v1h-1zM8 27h2v1h-2zM11 27h3v1h-3zM17 27h1v1h-1zM19 27h6v1h-6zM26 27h1v1h-1zM31 27h1v1h-1zM33 27h4v1h-4zM4 28h2v1h-2zM7 28h1v1h-1zM10 28h2v1h-2zM13 28h3v1h-3zM17 28h2v1h-2zM20 28h1v1h-1zM24 28h1v1h-1zM26 28h8v1h-8zM36 28h1v1h-1zM12 29h4v1h-4zM18 29h3v1h-3zM23 29h1v1h-1zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h2v1h-2zM16 30h3v1h-3zM21 30h2v1h-2zM26 30h3v1h-3zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h2v1h-2zM18 31h5v1h-5zM24 31h5v1h-5zM32 31h5v1h-5zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM16 32h1v1h-1zM18 32h2v1h-2zM24 32h3v1h-3zM28 32h6v1h-6zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM14 33h4v1h-4zM22 33h1v1h-1zM27 33h1v1h-1zM29 33h1v1h-1zM31 33h3v1h-3zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM13 34h3v1h-3zM17 34h7v1h-7zM25 34h2v1h-2zM29 34h1v1h-1zM31 34h2v1h-2zM35 34h2v1h-2zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM16 35h1v1h-1zM21 35h2v1h-2zM26 35h2v1h-2zM29 35h1v1h-1zM31 35h4v1h-4zM4 36h7v1h-7zM13 36h1v1h-1zM15 36h3v1h-3zM19 36h2v1h-2zM22 36h1v1h-1zM24 36h1v1h-1zM28 36h2v1h-2zM31 36h1v1h-1zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-19" tabindex="-1" data-n="19" data-roman="XIX" aria-labelledby="title-19">
+ <div class="caption">
+  <a class="anchor" href="#paper-19" aria-label="Permanent link to Paper XIX"><span>19</span> Paper XIX</a>
+  <span class="version">R06.2 &nbsp;·&nbsp; 15 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/19_Paper_XIX_Hologram.png" aria-label="Enlarge poster for Paper XIX">
+   <img src="posters/19_Paper_XIX_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XIX. Height certificates.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Height certificates</p>
+   <h2 id="title-19"><a href="pdf/19_Paper_XIX_R06_2.pdf">Height certificates and saturation at two for rational points on elliptic curves</a></h2>
+   <p class="insight">All 547 final pivot lower bounds are positive for the supplied points on 145 selected curves.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25659320" aria-label="Zenodo DOI for Paper XIX, 10.5281/zenodo.25659320">10.5281/zenodo.25659320 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XIX">
+  <a class="primary" href="pdf/19_Paper_XIX_R06_2.pdf" download aria-label="Download PDF for Paper XIX">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/19_Paper_XIX_Hologram.png" download aria-label="Download PNG poster for Paper XIX">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XIX">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/bsd-height-certificates/blob/0110a9c661a5acca739dc0b268d943010354ef6b/Paper_XIX_R06_2.pdf" aria-label="View Paper XIX PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>bbfa481b939c48223c61ba155b0a58cd<wbr>dacddb3e732f04d96c5d5db8b264c25f</code>
+  <p><strong>PNG</strong> SHA-256</p><code>1b30ecb3a8fb610cb0748097080b8b64<wbr>69fb07e9d118797cf4acbfa87fe13e35</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h2v1h-2zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h2v1h-2zM23 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h2v1h-2zM21 7h1v1h-1zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM15 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM17 9h2v1h-2zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h6v1h-6zM19 11h3v1h-3zM23 11h5v1h-5zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h4v1h-4zM19 12h1v1h-1zM22 12h4v1h-4zM28 12h4v1h-4zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM4 14h1v1h-1zM6 14h1v1h-1zM9 14h5v1h-5zM16 14h1v1h-1zM18 14h1v1h-1zM20 14h2v1h-2zM23 14h1v1h-1zM25 14h1v1h-1zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM4 15h3v1h-3zM9 15h1v1h-1zM12 15h2v1h-2zM15 15h2v1h-2zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h3v1h-3zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h3v1h-3zM9 16h4v1h-4zM14 16h2v1h-2zM19 16h1v1h-1zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h2v1h-2zM9 17h1v1h-1zM12 17h2v1h-2zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h3v1h-3zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM6 18h1v1h-1zM9 18h3v1h-3zM13 18h4v1h-4zM21 18h2v1h-2zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h3v1h-3zM34 18h2v1h-2zM6 19h3v1h-3zM11 19h3v1h-3zM15 19h1v1h-1zM17 19h3v1h-3zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h4v1h-4zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM7 20h2v1h-2zM10 20h3v1h-3zM14 20h1v1h-1zM16 20h4v1h-4zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM13 21h5v1h-5zM20 21h2v1h-2zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM17 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM6 23h2v1h-2zM9 23h1v1h-1zM11 23h4v1h-4zM17 23h1v1h-1zM19 23h3v1h-3zM23 23h5v1h-5zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM8 24h1v1h-1zM10 24h4v1h-4zM16 24h8v1h-8zM26 24h1v1h-1zM35 24h2v1h-2zM6 25h2v1h-2zM9 25h1v1h-1zM12 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h2v1h-2zM7 26h6v1h-6zM14 26h2v1h-2zM20 26h1v1h-1zM24 26h3v1h-3zM28 26h1v1h-1zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h1v1h-1zM8 27h2v1h-2zM11 27h2v1h-2zM15 27h2v1h-2zM18 27h1v1h-1zM21 27h1v1h-1zM25 27h6v1h-6zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h3v1h-3zM14 28h2v1h-2zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h2v1h-2zM16 29h1v1h-1zM18 29h1v1h-1zM21 29h3v1h-3zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h6v1h-6zM19 30h2v1h-2zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM15 31h3v1h-3zM21 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h1v1h-1zM16 32h3v1h-3zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h4v1h-4zM20 33h1v1h-1zM22 33h4v1h-4zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h3v1h-3zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM20 35h1v1h-1zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h4v1h-4zM19 36h1v1h-1zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article><article id="paper-20" tabindex="-1" data-n="20" data-roman="XX" aria-labelledby="title-20">
+ <div class="caption">
+  <a class="anchor" href="#paper-20" aria-label="Permanent link to Paper XX"><span>20</span> Paper XX</a>
+  <span class="version">R08 &nbsp;·&nbsp; 25 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/20_Paper_XX_Hologram.png" aria-label="Enlarge poster for Paper XX">
+   <img src="posters/20_Paper_XX_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XX. Conductor windows.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Conductor windows</p>
+   <h2 id="title-20"><a href="pdf/20_Paper_XX_R08.pdf">Conductor windows and saturation at two for rational points on elliptic curves</a></h2>
+   <p class="insight">Each of the 28 minimum sets contains 13 primes. Four primes occur in every set for the 145 models.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25672880" aria-label="Zenodo DOI for Paper XX, 10.5281/zenodo.25672880">10.5281/zenodo.25672880 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XX">
+  <a class="primary" href="pdf/20_Paper_XX_R08.pdf" download aria-label="Download PDF for Paper XX">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/20_Paper_XX_Hologram.png" download aria-label="Download PNG poster for Paper XX">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XX">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/bsd-conductor-windows/blob/740ee27e808190d99144a6c0596309eeb8b6f50b/Paper_XX_R08.pdf" aria-label="View Paper XX PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>a84cd5d0be17bc33bccd693d91b5451b<wbr>18cffe28db5498c908301b8ba1eba957</code>
+  <p><strong>PNG</strong> SHA-256</p><code>89f553e24d74f58b5a36282eb364cbf8<wbr>91d05288e331aa3c562795a6ea973ae1</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM17 4h1v1h-1zM23 4h3v1h-3zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM19 5h3v1h-3zM23 5h1v1h-1zM25 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h6v1h-6zM20 6h1v1h-1zM23 6h2v1h-2zM26 6h2v1h-2zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM17 7h2v1h-2zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h2v1h-2zM17 8h1v1h-1zM20 8h2v1h-2zM27 8h2v1h-2zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h2v1h-2zM19 9h1v1h-1zM21 9h1v1h-1zM27 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h2v1h-2zM15 11h2v1h-2zM19 11h1v1h-1zM21 11h1v1h-1zM24 11h2v1h-2zM5 12h2v1h-2zM8 12h1v1h-1zM10 12h2v1h-2zM14 12h5v1h-5zM21 12h3v1h-3zM25 12h1v1h-1zM28 12h1v1h-1zM30 12h1v1h-1zM32 12h5v1h-5zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM5 14h2v1h-2zM10 14h1v1h-1zM12 14h2v1h-2zM16 14h1v1h-1zM21 14h1v1h-1zM26 14h1v1h-1zM28 14h2v1h-2zM31 14h1v1h-1zM34 14h3v1h-3zM9 15h1v1h-1zM14 15h1v1h-1zM16 15h3v1h-3zM23 15h3v1h-3zM28 15h3v1h-3zM32 15h1v1h-1zM35 15h2v1h-2zM4 16h1v1h-1zM6 16h6v1h-6zM15 16h1v1h-1zM18 16h3v1h-3zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h1v1h-1zM8 17h2v1h-2zM12 17h3v1h-3zM18 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM25 17h2v1h-2zM30 17h2v1h-2zM36 17h1v1h-1zM6 18h2v1h-2zM10 18h1v1h-1zM12 18h3v1h-3zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM33 18h4v1h-4zM6 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h5v1h-5zM21 19h1v1h-1zM23 19h1v1h-1zM25 19h2v1h-2zM28 19h1v1h-1zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM5 20h3v1h-3zM10 20h1v1h-1zM12 20h1v1h-1zM15 20h2v1h-2zM18 20h3v1h-3zM22 20h1v1h-1zM25 20h2v1h-2zM28 20h3v1h-3zM8 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h3v1h-3zM20 21h2v1h-2zM25 21h1v1h-1zM29 21h3v1h-3zM36 21h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM18 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM30 22h1v1h-1zM34 22h3v1h-3zM4 23h1v1h-1zM6 23h2v1h-2zM9 23h1v1h-1zM12 23h3v1h-3zM18 23h2v1h-2zM22 23h1v1h-1zM24 23h2v1h-2zM27 23h1v1h-1zM29 23h4v1h-4zM36 23h1v1h-1zM6 24h2v1h-2zM9 24h3v1h-3zM13 24h1v1h-1zM15 24h5v1h-5zM21 24h4v1h-4zM26 24h2v1h-2zM30 24h1v1h-1zM33 24h1v1h-1zM35 24h1v1h-1zM6 25h2v1h-2zM11 25h2v1h-2zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h2v1h-2zM21 25h4v1h-4zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h1v1h-1zM6 26h1v1h-1zM9 26h2v1h-2zM12 26h1v1h-1zM16 26h2v1h-2zM19 26h1v1h-1zM23 26h3v1h-3zM28 26h3v1h-3zM32 26h1v1h-1zM35 26h2v1h-2zM5 27h4v1h-4zM12 27h1v1h-1zM20 27h1v1h-1zM24 27h3v1h-3zM28 27h2v1h-2zM36 27h1v1h-1zM4 28h1v1h-1zM9 28h3v1h-3zM14 28h1v1h-1zM18 28h4v1h-4zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM26 29h3v1h-3zM32 29h2v1h-2zM35 29h2v1h-2zM4 30h7v1h-7zM12 30h3v1h-3zM16 30h1v1h-1zM19 30h4v1h-4zM24 30h2v1h-2zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM34 30h1v1h-1zM36 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h3v1h-3zM18 31h1v1h-1zM21 31h1v1h-1zM23 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h2v1h-2zM20 32h1v1h-1zM22 32h1v1h-1zM28 32h6v1h-6zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM13 33h1v1h-1zM16 33h1v1h-1zM18 33h1v1h-1zM21 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM28 33h1v1h-1zM32 33h1v1h-1zM34 33h3v1h-3zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM18 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h4v1h-4zM17 35h1v1h-1zM20 35h1v1h-1zM23 35h1v1h-1zM25 35h2v1h-2zM28 35h1v1h-1zM32 35h1v1h-1zM35 35h1v1h-1zM4 36h7v1h-7zM14 36h1v1h-1zM16 36h4v1h-4zM22 36h1v1h-1zM25 36h2v1h-2zM28 36h3v1h-3zM32 36h1v1h-1zM35 36h2v1h-2z"/></svg></template>
+</article><article id="paper-21" tabindex="-1" data-n="21" data-roman="XXI" aria-labelledby="title-21">
+ <div class="caption">
+  <a class="anchor" href="#paper-21" aria-label="Permanent link to Paper XXI"><span>21</span> Paper XXI</a>
+  <span class="version">R06 &nbsp;·&nbsp; 26 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/21_Paper_XXI_Hologram.png" aria-label="Enlarge poster for Paper XXI">
+   <img src="posters/21_Paper_XXI_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XXI. Two height tests.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Two height tests</p>
+   <h2 id="title-21"><a href="pdf/21_Paper_XXI_R06.pdf">Height thresholds and square orders in finite Mordell–Weil certificates</a></h2>
+   <p class="insight">At the illustrative cap <i>N</i><sup>1/20</sup>, the two height tests disagree on 63 of 145 selected subgroups.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25692849" aria-label="Zenodo DOI for Paper XXI, 10.5281/zenodo.25692849">10.5281/zenodo.25692849 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XXI">
+  <a class="primary" href="pdf/21_Paper_XXI_R06.pdf" download aria-label="Download PDF for Paper XXI">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/21_Paper_XXI_Hologram.png" download aria-label="Download PNG poster for Paper XXI">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XXI">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/bsd-conductor-windows/blob/main/docs/series/pdf/21_Paper_XXI_R06.pdf" aria-label="View Paper XXI PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>463b5c4e14188a4298e34cf027ea9513<wbr>5c750301fb87806c9302c038ac48a734</code>
+  <p><strong>PNG</strong> SHA-256</p><code>f681d340467b4fb686f6d9c4a6fa2c92<wbr>52ceec7845b5f17b0838ddccb783c945</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM13 4h2v1h-2zM18 4h3v1h-3zM23 4h1v1h-1zM26 4h2v1h-2zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM17 5h2v1h-2zM20 5h2v1h-2zM24 5h1v1h-1zM27 5h2v1h-2zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h4v1h-4zM17 6h2v1h-2zM20 6h1v1h-1zM22 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM16 7h3v1h-3zM22 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM26 8h1v1h-1zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM25 9h2v1h-2zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM15 11h4v1h-4zM21 11h1v1h-1zM23 11h1v1h-1zM5 12h3v1h-3zM9 12h2v1h-2zM14 12h2v1h-2zM21 12h1v1h-1zM24 12h2v1h-2zM34 12h2v1h-2zM6 13h1v1h-1zM8 13h1v1h-1zM16 13h2v1h-2zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM27 13h1v1h-1zM30 13h2v1h-2zM33 13h2v1h-2zM36 13h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM15 14h1v1h-1zM17 14h2v1h-2zM20 14h1v1h-1zM22 14h1v1h-1zM26 14h2v1h-2zM29 14h1v1h-1zM31 14h3v1h-3zM35 14h2v1h-2zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM13 15h4v1h-4zM19 15h3v1h-3zM23 15h2v1h-2zM26 15h6v1h-6zM33 15h1v1h-1zM35 15h2v1h-2zM4 16h1v1h-1zM10 16h2v1h-2zM13 16h4v1h-4zM18 16h1v1h-1zM20 16h1v1h-1zM24 16h1v1h-1zM27 16h1v1h-1zM31 16h3v1h-3zM36 16h1v1h-1zM5 17h4v1h-4zM11 17h1v1h-1zM14 17h1v1h-1zM16 17h6v1h-6zM24 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM35 17h1v1h-1zM4 18h3v1h-3zM10 18h2v1h-2zM13 18h5v1h-5zM20 18h1v1h-1zM23 18h3v1h-3zM28 18h1v1h-1zM30 18h2v1h-2zM33 18h1v1h-1zM4 19h3v1h-3zM8 19h2v1h-2zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h2v1h-2zM22 19h1v1h-1zM25 19h2v1h-2zM28 19h3v1h-3zM32 19h3v1h-3zM4 20h7v1h-7zM12 20h1v1h-1zM14 20h2v1h-2zM18 20h2v1h-2zM21 20h1v1h-1zM25 20h1v1h-1zM29 20h2v1h-2zM32 20h3v1h-3zM7 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h5v1h-5zM21 21h1v1h-1zM25 21h3v1h-3zM29 21h2v1h-2zM32 21h2v1h-2zM36 21h1v1h-1zM6 22h5v1h-5zM14 22h1v1h-1zM19 22h4v1h-4zM25 22h1v1h-1zM31 22h2v1h-2zM34 22h2v1h-2zM4 23h2v1h-2zM8 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM17 23h1v1h-1zM21 23h3v1h-3zM26 23h2v1h-2zM32 23h1v1h-1zM35 23h1v1h-1zM5 24h1v1h-1zM7 24h4v1h-4zM12 24h4v1h-4zM17 24h3v1h-3zM26 24h4v1h-4zM33 24h2v1h-2zM36 24h1v1h-1zM4 25h3v1h-3zM9 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM16 25h3v1h-3zM20 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM27 25h4v1h-4zM33 25h1v1h-1zM36 25h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM14 26h4v1h-4zM19 26h9v1h-9zM29 26h2v1h-2zM33 26h4v1h-4zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM12 27h4v1h-4zM19 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM27 27h3v1h-3zM31 27h3v1h-3zM36 27h1v1h-1zM4 28h1v1h-1zM6 28h5v1h-5zM12 28h2v1h-2zM15 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM28 28h5v1h-5zM35 28h1v1h-1zM12 29h3v1h-3zM16 29h2v1h-2zM19 29h10v1h-10zM32 29h2v1h-2zM4 30h7v1h-7zM17 30h5v1h-5zM23 30h1v1h-1zM25 30h1v1h-1zM27 30h2v1h-2zM30 30h1v1h-1zM32 30h1v1h-1zM35 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h3v1h-3zM21 31h2v1h-2zM27 31h2v1h-2zM32 31h4v1h-4zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM13 32h5v1h-5zM20 32h1v1h-1zM22 32h1v1h-1zM26 32h7v1h-7zM34 32h1v1h-1zM36 32h1v1h-1zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h1v1h-1zM16 33h1v1h-1zM19 33h1v1h-1zM23 33h1v1h-1zM26 33h3v1h-3zM31 33h1v1h-1zM33 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM12 34h2v1h-2zM16 34h1v1h-1zM19 34h1v1h-1zM22 34h1v1h-1zM24 34h2v1h-2zM27 34h1v1h-1zM30 34h2v1h-2zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM16 35h1v1h-1zM18 35h3v1h-3zM24 35h1v1h-1zM26 35h1v1h-1zM28 35h5v1h-5zM36 35h1v1h-1zM4 36h7v1h-7zM14 36h2v1h-2zM23 36h4v1h-4zM32 36h1v1h-1zM34 36h1v1h-1z"/></svg></template>
+</article><article id="paper-22" tabindex="-1" data-n="22" data-roman="XXII" aria-labelledby="title-22">
+ <div class="caption">
+  <a class="anchor" href="#paper-22" aria-label="Permanent link to Paper XXII"><span>22</span> Paper XXII</a>
+  <span class="version">2026-12-26 &nbsp;·&nbsp; 24 pages</span>
+ </div>
+ <div class="entry">
+  <a class="thumbnail" href="posters/22_Paper_XXII_Hologram.png" aria-label="Enlarge poster for Paper XXII">
+   <img src="posters/22_Paper_XXII_Hologram.png" width="1440" height="2520" loading="lazy" decoding="async" alt="Holographic poster for Paper XXII. Merak • HIP 53910.">
+   <span aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
+  </a>
+  <div class="bibliography">
+   <p class="topic">Merak • HIP 53910</p>
+   <h2 id="title-22"><a href="pdf/22_Paper_XXII_2026-12-26.pdf">Aperture-Transfer Limits and Interval-Certified Astrometric Diagnostics for Hubble Space Telescope Observations of HIP 53910</a></h2>
+   <p class="insight">Two Hubble offsets differ in length by only 0.008247″. Their vector difference measures 1.603296″.</p>
+   <a class="doi" href="https://doi.org/10.5281/zenodo.25671217" aria-label="Zenodo DOI for Paper XXII, 10.5281/zenodo.25671217">10.5281/zenodo.25671217 <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+ <nav class="actions" aria-label="Files for Paper XXII">
+  <a class="primary" href="pdf/22_Paper_XXII_2026-12-26.pdf" download aria-label="Download PDF for Paper XXII">PDF <span aria-hidden="true">↓</span></a>
+  <a class="png" href="posters/22_Paper_XXII_Hologram.png" download aria-label="Download PNG poster for Paper XXII">Poster PNG <span aria-hidden="true">↓</span></a>
+  <button class="enlarge js" type="button" aria-label="Enlarge QR code for Paper XXII">View QR</button>
+  <a class="github" href="https://github.com/eit-orbitos/Paper-XXII-HIP53910/blob/e9b4493f38b602b103daf8f5bce08ecb1b8943c2/Mladenovski_Mladenski_2026_Main_Manuscript.pdf" aria-label="View Paper XXII PDF on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+ </nav>
+ <div class="hashes" aria-label="File checksums">
+  <p><strong>PDF</strong> SHA-256</p><code>ec9d8b89c716b5597e45dd80c7094f64<wbr>d681b978cbbc68ec828d549a76d4d466</code>
+  <p><strong>PNG</strong> SHA-256</p><code>0fb7376156e1ccd5ffb70db8b11226c5<wbr>f3af036863f748f6f38e551b7fc8f233</code>
+ </div>
+ <template><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for this DOI" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path fill="black" d="M4 4h7v1h-7zM12 4h2v1h-2zM23 4h2v1h-2zM27 4h1v1h-1zM30 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM18 5h2v1h-2zM21 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM16 6h1v1h-1zM20 6h2v1h-2zM23 6h1v1h-1zM26 6h1v1h-1zM30 6h1v1h-1zM32 6h3v1h-3zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h2v1h-2zM18 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h3v1h-3zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h3v1h-3zM18 8h4v1h-4zM23 8h1v1h-1zM26 8h3v1h-3zM30 8h1v1h-1zM32 8h3v1h-3zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h2v1h-2zM15 9h1v1h-1zM17 9h2v1h-2zM20 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h7v1h-7zM12 11h3v1h-3zM17 11h1v1h-1zM20 11h2v1h-2zM23 11h5v1h-5zM5 12h1v1h-1zM7 12h1v1h-1zM9 12h4v1h-4zM14 12h1v1h-1zM16 12h2v1h-2zM22 12h4v1h-4zM27 12h5v1h-5zM33 12h2v1h-2zM36 12h1v1h-1zM5 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h4v1h-4zM35 13h2v1h-2zM5 14h2v1h-2zM8 14h1v1h-1zM10 14h3v1h-3zM16 14h2v1h-2zM20 14h2v1h-2zM23 14h1v1h-1zM28 14h1v1h-1zM31 14h2v1h-2zM34 14h1v1h-1zM36 14h1v1h-1zM4 15h3v1h-3zM8 15h1v1h-1zM12 15h1v1h-1zM15 15h3v1h-3zM21 15h1v1h-1zM23 15h1v1h-1zM25 15h5v1h-5zM32 15h2v1h-2zM35 15h1v1h-1zM4 16h5v1h-5zM10 16h2v1h-2zM13 16h3v1h-3zM19 16h1v1h-1zM25 16h3v1h-3zM30 16h1v1h-1zM33 16h1v1h-1zM5 17h1v1h-1zM12 17h2v1h-2zM16 17h2v1h-2zM19 17h1v1h-1zM21 17h1v1h-1zM25 17h1v1h-1zM29 17h4v1h-4zM35 17h2v1h-2zM9 18h3v1h-3zM13 18h3v1h-3zM21 18h2v1h-2zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h3v1h-3zM34 18h2v1h-2zM6 19h1v1h-1zM8 19h1v1h-1zM11 19h3v1h-3zM17 19h2v1h-2zM20 19h2v1h-2zM23 19h1v1h-1zM25 19h2v1h-2zM28 19h1v1h-1zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM7 20h2v1h-2zM10 20h3v1h-3zM14 20h1v1h-1zM16 20h3v1h-3zM22 20h2v1h-2zM25 20h1v1h-1zM28 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM35 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h2v1h-2zM13 21h5v1h-5zM20 21h2v1h-2zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM33 21h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM22 22h1v1h-1zM24 22h2v1h-2zM30 22h1v1h-1zM34 22h3v1h-3zM6 23h4v1h-4zM11 23h2v1h-2zM17 23h1v1h-1zM19 23h3v1h-3zM23 23h3v1h-3zM27 23h1v1h-1zM30 23h2v1h-2zM35 23h2v1h-2zM4 24h1v1h-1zM7 24h6v1h-6zM14 24h1v1h-1zM17 24h1v1h-1zM19 24h2v1h-2zM23 24h1v1h-1zM26 24h1v1h-1zM35 24h2v1h-2zM7 25h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM20 25h2v1h-2zM23 25h2v1h-2zM30 25h1v1h-1zM34 25h3v1h-3zM4 26h2v1h-2zM7 26h4v1h-4zM14 26h1v1h-1zM19 26h1v1h-1zM24 26h3v1h-3zM28 26h1v1h-1zM30 26h1v1h-1zM36 26h1v1h-1zM5 27h1v1h-1zM8 27h2v1h-2zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h1v1h-1zM25 27h6v1h-6zM33 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM9 28h3v1h-3zM14 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM23 28h4v1h-4zM28 28h5v1h-5zM35 28h2v1h-2zM12 29h1v1h-1zM16 29h3v1h-3zM21 29h3v1h-3zM27 29h2v1h-2zM32 29h2v1h-2zM36 29h1v1h-1zM4 30h7v1h-7zM12 30h1v1h-1zM14 30h4v1h-4zM19 30h2v1h-2zM22 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h3v1h-3zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM15 31h4v1h-4zM21 31h3v1h-3zM28 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM6 32h3v1h-3zM10 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM26 32h1v1h-1zM28 32h6v1h-6zM35 32h2v1h-2zM4 33h1v1h-1zM6 33h3v1h-3zM10 33h1v1h-1zM12 33h3v1h-3zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h3v1h-3zM27 33h2v1h-2zM30 33h1v1h-1zM32 33h4v1h-4zM4 34h1v1h-1zM6 34h3v1h-3zM10 34h1v1h-1zM14 34h3v1h-3zM18 34h1v1h-1zM20 34h1v1h-1zM22 34h1v1h-1zM26 34h2v1h-2zM32 34h2v1h-2zM36 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h2v1h-2zM15 35h2v1h-2zM19 35h2v1h-2zM25 35h1v1h-1zM28 35h2v1h-2zM4 36h7v1h-7zM14 36h4v1h-4zM21 36h2v1h-2zM24 36h6v1h-6zM32 36h2v1h-2zM35 36h1v1h-1z"/></svg></template>
+</article>
+ </div>
+ <p class="empty" hidden id="empty">No papers match this search. Try a shorter term or a paper number.</p>
+</main>
+<div class="wrap"><footer class="footer"><a href="../">Paper XX · Original gallery</a><span>Compare each file’s SHA-256 with the <a href="SHA256SUMS.txt">manifest</a>.</span><a href="#top">Back to top ↑</a></footer></div>
+<dialog id="viewer" aria-labelledby="view-name" aria-describedby="view-title">
+ <div class="modal-nav"><h2 id="view-name"></h2><button type="button" id="toggle">Enlarge QR</button><button type="button" id="close" autofocus>Close ×</button></div>
+ <div class="modal-body">
+ <a id="stage" class="stage"></a>
+ <div class="modal-side"><h3 id="view-title"></h3><p id="view-note"></p><a class="modal-doi" id="view-doi"></a>
+ <div class="view-links"><a class="primary" id="view-pdf" download>PDF ↓</a><a id="view-png" download>Poster PNG ↓</a></div></div>
+ </div>
+</dialog>
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const grid = $('#results'), field = $('#filter'), order = $('#order'), jump = $('#jump');
+const cards = Array.from(grid.children), modal = $('#viewer');
+const clean = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[–—−]/g,'-').trim().toLowerCase();
+const index = new Map(cards.map(c=>[c,clean(c.textContent+' '+c.querySelector('.doi').href).replace(/\s+/g,' ')]));
+function filter(){
+ const q=clean(field.value);
+ const terms=q.split(/\s+/g);
+ let count=0;
+ for(const c of cards){
+   const ordinal=q.match(/^(?:paper\s+)?0*(\d{1,2}|[ivx]+)$/);
+   const ok=ordinal ? [c.dataset.n,c.dataset.roman.toLowerCase()].includes(ordinal[1]) : terms.every(w=>index.get(c).includes(w));
+   c.hidden=!ok;
+   count+=Number(ok);
+ }
+ $('#count').textContent=count+' of '+cards.length;
+ $('#empty').hidden=count!==0;
+}
+function sortCards(){
+ const mode=order.value;
+ let ordered=cards.slice();
+ if(mode==='reverse')ordered.reverse();
+ if(mode==='title')ordered.sort((a,b)=>a.querySelector('h2').textContent.localeCompare(b.querySelector('h2').textContent,'en'));
+ for(const c of ordered)grid.append(c);
+}
+function follow(){
+ const target=cards.find(c=>'#'+c.id===location.hash);
+ if(!target)return;
+ if(target.hidden){field.value='';filter()}
+ target.focus({preventScroll:true});
+ target.scrollIntoView({block:'start'});
+}
+field.addEventListener('input',filter);
+order.addEventListener('change',sortCards);
+jump.addEventListener('change',()=>{
+ if(jump.value){if(location.hash===jump.value)follow();else location.hash=jump.value}
+ jump.selectedIndex=0;
+});
+window.addEventListener('hashchange',follow);
+let active,qrMode;
+function view(c,qr){
+ active=c;
+ qrMode=qr;
+ const name='Paper '+c.dataset.roman;
+ $('#view-name').textContent=name;
+ $('#view-title').textContent=c.querySelector('h2').textContent;
+ const url=c.querySelector('.doi').href;
+ $('#view-doi').href=url;
+ $('#view-doi').textContent=url.replace('https://doi.org/','')+' ↗';
+ $('#view-pdf').href=c.querySelector('.primary').href;
+ $('#view-png').href=c.querySelector('.png').href;
+ const stage=$('#stage');
+ stage.href=url;
+ stage.setAttribute('aria-label','Open the DOI for '+name);
+ if(qr){
+  stage.replaceChildren(c.querySelector('template').content.cloneNode(true));
+ }else{
+  const image=new Image(1440,2520);
+  image.alt=c.querySelector('img').alt;
+  image.src=c.querySelector('.thumbnail').href;
+  stage.replaceChildren(image);
+ }
+ $('#toggle').textContent=qr?'Show poster':'Enlarge QR';
+ $('#view-note').textContent=qr?'Scan the code or tap it to open the Zenodo record.':'Tap the poster to open the paper on Zenodo. Use the enlarged QR code to scan with another device.';
+ if(!modal.open)modal.showModal();
+ modal.scrollTop=0;
+}
+if(typeof modal.showModal==='function'){
+ for(const card of cards){
+  card.querySelector('.thumbnail').addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();view(card,false);
+  });
+  card.querySelector('.enlarge').addEventListener('click',()=>view(card,true));
+ }
+ $('#toggle').addEventListener('click',()=>view(active,!qrMode));
+ $('#close').addEventListener('click',()=>modal.close());
+ modal.addEventListener('close',()=>$('#stage').replaceChildren());
+}else{
+ for(const el of document.querySelectorAll('.enlarge'))el.hidden=true;
+}
+document.documentElement.classList.add('enabled');
+filter();sortCards();follow();
+</script>
+</body>
+</html>
