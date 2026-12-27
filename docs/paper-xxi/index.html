@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#060b17">
+<title>Height thresholds and square orders in finite Mordell–Weil certificates · Paper XXI R06</title>
+<meta name="description" content="Toni Mladenovski and Mihail Mladenski compare two height tests on 145 selected subgroups. See the holographic poster and read Paper XXI R06 on Zenodo.">
+<meta property="og:title" content="One cap, two height tests · Paper XXI R06">
+<meta property="og:image" content="https://eit-orbitos.github.io/bsd-conductor-windows/paper-xxi/Paper_XXI_Hologram_R06.png">
+<meta property="og:image:alt" content="Holographic poster showing how two height tests disagree on 63 of 145 selected subgroups.">
+<meta name="citation_title" content="Height thresholds and square orders in finite Mordell–Weil certificates">
+<meta name="citation_author" content="Mladenovski, Toni">
+<meta name="citation_author" content="Mladenski, Mihail">
+<meta name="citation_doi" content="10.5281/zenodo.25692849">
+<meta name="citation_pdf_url" content="https://zenodo.org/records/25692849/files/Paper_XXI_R06.pdf">
+<style>
+:root{color-scheme:dark;--ink:#f0f6ff;--muted:#b6c9df;--cyan:#5ee7f9;--rule:#2c4259}
+*{box-sizing:border-box}
+body{background:#060b17;color:var(--ink);font:1rem/1.52 system-ui,sans-serif;margin:0}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{color:var(--cyan)}
+a:focus-visible{outline:3px solid #ffcc76;outline-offset:4px}
+main{display:grid;gap:1.15rem;max-width:41rem;margin:auto;padding:1rem}
+.preview{line-height:0;display:block;background:#050b18;border:1px solid var(--rule)}
+.preview:hover{border-color:var(--cyan)}
+img{width:100%;height:auto;display:block}
+.eyebrow{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;align-items:center;color:var(--cyan);font:600 .775rem/1.45 ui-monospace,monospace;letter-spacing:.105em;text-transform:uppercase;margin:0 0 1.1rem}
+.eyebrow span{color:var(--muted);font-weight:400;letter-spacing:.05em}
+h1{font-size:clamp(1.45rem,3.05vw,2.25rem);margin:.9rem 0;line-height:1.13;letter-spacing:-.035em;font-weight:620;text-wrap:balance}
+p{margin:.6rem 0;color:var(--muted)}
+.hint{font-size:.925rem}
+nav{display:grid;gap:.6rem;margin:0 0 1.35rem}
+nav a{display:flex;justify-content:space-between;align-items:center;padding:.62rem 1rem;min-height:3rem;font-weight:580;letter-spacing:-.01em;line-height:1.33;gap:.6rem;text-decoration:none;border:1px solid #3c526b;border-radius:6px;background:#101e31}
+nav a:hover{border-color:var(--cyan)}
+nav a span{position:relative;width:14px;height:14px;flex:0 0 14px;color:var(--cyan)}
+nav a span:before,nav a span:after{content:"";position:absolute;top:1px;right:1px}
+nav a span:before{width:9px;height:9px;border-top:2px solid;border-right:2px solid}
+nav a span:after{width:15px;border-top:2px solid;transform-origin:right center;transform:rotate(-45deg)}
+nav a.media span{transform:rotate(135deg)}
+nav a.primary{background:var(--cyan);border-color:var(--cyan);color:#06111e}
+nav a.primary:hover{background:#9af4ff}
+nav a.primary span{color:inherit}
+nav a.media{background:transparent}
+.info{display:flex;flex-direction:column}
+.intro{order:2}
+.actions{order:1}
+footer{order:3;border-top:1px solid var(--rule);padding-top:.85rem;margin-top:1rem;font-size:.8rem;line-height:1.7;color:var(--muted)}
+footer a{display:inline-block}
+@media(min-width:55rem){
+ body{display:grid;min-height:100vh;align-content:center}
+ main{width:100%;max-width:78rem;grid-template-columns:minmax(0,1.32fr) minmax(21rem,1fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding:2rem 3vw}
+ .picture{max-width:max(26rem,58vh);width:100%;justify-self:end}
+ .intro{order:0}
+ .hint{margin-top:1.55rem}
+ footer{margin:0}
+}
+.jump{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-bottom:.78rem}
+.jump span{color:var(--muted);font-size:.905rem}
+.jump a,.back{display:inline-flex;align-items:center;justify-content:center;border-radius:6px;min-height:44px;padding:.45rem 1rem;background:var(--cyan);font-weight:670;flex-shrink:0;color:#06111e;text-decoration:none}
+.jump a:hover,.back:hover{background:#9af4ff}
+#scan{display:none}
+#scan:target{display:grid;align-content:center;justify-items:center;gap:1rem;min-height:100vh;min-height:100svh;padding:1.25rem .75rem;text-align:center;background:#060b17}
+#scan h2{font-size:clamp(1.25rem,4vw,1.7rem);line-height:1.2;letter-spacing:-.03em;margin:0}
+#scan p{margin:0;font-size:.93rem;max-width:25rem}
+#bigcode{display:grid;justify-items:center;gap:.75rem;max-width:100%;color:var(--cyan);font-size:.9rem;overflow-wrap:anywhere}
+#bigcode img{width:246px;max-width:100%;background:white;image-rendering:pixelated}
+@media(min-width:343px){#bigcode img{width:287px}}
+@media(min-width:382px){#bigcode img{width:328px}}
+@media print{.jump,#scan:target{display:none}.picture{max-width:none}main{display:block;padding:0}.info{display:none}.preview{border:0;max-width:none}img{max-height:94vh;object-fit:contain}}
+main > *{min-width:0}
+.archive{border-top:1px solid var(--rule);padding-top:.85rem;font-size:.93rem;margin:0 0 1rem}
+.archive a{display:inline-block;color:var(--ink);padding:.28rem 0}
+.archive a:hover{color:var(--cyan)}
+.jump span{color:var(--cyan);font:600 .82rem/1.35 ui-monospace,monospace;letter-spacing:.05em}
+#scan:target{grid-template-columns:minmax(0,1fr)}
+@media screen and (max-width:342px){.jump a{padding:.45rem .72rem}}
+@media screen{body:has(#scan:target) main{display:none}}
+</style>
+</head>
+<body>
+<main id="overview">
+<div class="picture">
+<div class="jump"><span>PAPER XXI · R06</span><a href="#scan" id="zoom">Enlarge QR</a></div>
+<a class="preview" id="original" href="https://doi.org/10.5281/zenodo.25692849" aria-label="Open Paper XXI R06 on Zenodo" aria-describedby="counts">
+<img src="Paper_XXI_Hologram_R06.png" width="1200" height="2100" fetchpriority="high" alt="One cap, two height tests. Each trace connects two values for one subgroup. Both values are below the cap in 38 cases, above it in 44 and on opposite sides in 63.">
+</a>
+</div>
+<div class="info">
+<header class="intro">
+<p class="eyebrow">Paper XXI · R06 <span>EIT Networks LLC</span></p>
+<h1>Height thresholds and square orders in finite Mordell–Weil certificates</h1>
+<p>Toni Mladenovski and Mihail Mladenski</p>
+<p id="counts">For 63 of 145 selected subgroups, the determinant root lies below the height cap <i>N</i><sup>1/20</sup>, yet a full set of independent points requires a higher cap. Here <i>N</i> is the conductor of the curve.</p>
+<p class="hint">These finite tests apply to the selected subgroups. They do not establish the Birch and Swinnerton-Dyer conjecture. See Table 5, p. 16.</p>
+</header>
+<div class="actions">
+<p class="hint" id="guide">Tap the poster or scan its QR code to open the preprint on Zenodo.</p>
+<nav aria-label="Paper, poster and author links">
+<a class="primary" id="source" href="https://doi.org/10.5281/zenodo.25692849">Open Paper XXI · R06 <span aria-hidden="true"></span></a>
+<a class="media" id="pdf" href="https://zenodo.org/records/25692849/files/Paper_XXI_R06.pdf?download=1">Download preprint · PDF, 26 pages <span aria-hidden="true"></span></a>
+<a class="media" id="download" href="Paper_XXI_Hologram_R06_HD.png" download="Paper_XXI_Hologram_R06_HD.png">Download poster · PNG, 2400 × 4200 <span aria-hidden="true"></span></a>
+<a id="orcid" href="https://orcid.org/0009-0009-8343-662X">Toni Mladenovski on ORCID <span aria-hidden="true"></span></a>
+</nav>
+<p class="archive">Previous in the series · <a id="paper-xx" href="../">Paper XX · Conductor windows</a></p>
+</div>
+<footer>
+Preprint and poster · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a><br>
+DOI · <a href="https://doi.org/10.5281/zenodo.25692849">10.5281/zenodo.25692849</a>
+</footer>
+</div>
+</main>
+<section id="scan" tabindex="-1" aria-labelledby="scan-heading">
+<h2 id="scan-heading">Scan for Paper XXI · R06</h2>
+<p>Scan with a second device or tap the code to open the preprint on this device.</p>
+<a id="bigcode" href="https://doi.org/10.5281/zenodo.25692849">
+<img width="820" height="820" alt="QR code for Paper XXI R06 on Zenodo" src="Paper_XXI_R06_QR.png">
+<span>doi.org/10.5281/zenodo.25692849</span>
+</a>
+<a id="return" class="back" href="#overview">Back to the poster</a>
+</section>
+</body>
+</html>
